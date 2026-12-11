@@ -6,7 +6,7 @@ Flutter Catalog Feature is a self-contained feature module for applications that
 
 The repository uses a Flutter package structure to make the feature easy to develop, test, version, and integrate. That packaging choice does not change the product's identity: the deliverable is a reusable feature module. The `example/` directory is a small host application demonstrating integration; it is not the feature's primary product.
 
-> **Project status:** This documentation reflects the architecture and implementation decisions recorded during development. It distinguishes current implementation from deferred or future work. Verify the relevant code and run the checks in [Testing](docs/testing.md) before publishing a release.
+> **Project status:** This repository is a reusable feature module under active development. The documentation distinguishes current implementation from deferred or future work. Before a release, verify the relevant code and run the checks in [Testing](docs/testing.md).
 
 ## What the feature provides
 
