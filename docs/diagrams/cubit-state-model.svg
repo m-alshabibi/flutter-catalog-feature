@@ -1,0 +1,237 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="05 &#194;&#183; Cubit States">
+<rect width="1600" height="1000" fill="#0B1020"/>
+<g id="Masthead">
+<rect id="Series mark" x="64" y="55" width="34" height="29" rx="6" fill="#81E7A6"/>
+<text id="05" fill="#0B1020" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="71" y="75.5">05</tspan></text>
+<text id="FLUTTER CATALOG FEATURE" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="113" y="75.25">FLUTTER CATALOG FEATURE</tspan></text>
+<text id="STATE MACHINE" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="1395" y="75.25">STATE MACHINE</tspan></text>
+<text id="Cubit States" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="64" y="165.682">Cubit States</tspan></text>
+<text id="First load and refresh use separate flags so existing content can stay visible." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" letter-spacing="0em"><tspan x="66" y="212.091">First load and refresh use separate flags so existing content can stay visible.</tspan></text>
+</g>
+<g id="Diagram">
+<text id="01 / NORMAL PATH" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="272.375">01 / NORMAL PATH</tspan></text>
+<g id="idle" filter="url(#filter0_d_118_34)">
+<rect x="64" y="300" width="350" height="199" rx="15" fill="#121A33"/>
+<rect x="64.5" y="300.5" width="349" height="198" rx="14.5" stroke="#7589AC" stroke-opacity="0.31"/>
+<g id="01 / START" clip-path="url(#clip0_118_34)">
+<g id="wire glyph">
+<path id="Vector" d="M88 325H102M95 318V332M88 318H88.1M102 332H102.1" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+</g>
+<text id="01 / START_2" fill="#7589AC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="330.625">01 / START</tspan></text>
+</g>
+<text id="idle_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="85" y="368.045">idle</tspan></text>
+<text id="hasLoaded: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="397.375">hasLoaded: false</tspan></text>
+<text id="isLoading: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="424.375">isLoading: false</tspan></text>
+<text id="isRefreshing: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="451.375">isRefreshing: false</tspan></text>
+<text id="failure: none" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="478.375">failure: none</tspan></text>
+</g>
+<g id="loading" filter="url(#filter1_d_118_34)">
+<rect x="438" y="300" width="350" height="199" rx="15" fill="#121A33"/>
+<rect x="438.5" y="300.5" width="349" height="198" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="02 / FIRST REQUEST" clip-path="url(#clip1_118_34)">
+<g id="blue glyph">
+<path id="Vector_2" d="M466 332H472M469 329V332M462 319H476V329H462V319Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="02 / FIRST REQUEST_2" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="486" y="330.625">02 / FIRST REQUEST</tspan></text>
+</g>
+<text id="loading_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="459" y="368.045">loading</tspan></text>
+<text id="hasLoaded: false_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="459" y="397.375">hasLoaded: false</tspan></text>
+<text id="isLoading: true" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="459" y="424.375">isLoading: true</tspan></text>
+<text id="isRefreshing: false_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="459" y="451.375">isRefreshing: false</tspan></text>
+<text id="failure: none_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="459" y="478.375">failure: none</tspan></text>
+</g>
+<g id="loaded / empty" filter="url(#filter2_d_118_34)">
+<rect x="812" y="300" width="350" height="199" rx="15" fill="#121A33"/>
+<rect x="812.5" y="300.5" width="349" height="198" rx="14.5" stroke="#81E7A6" stroke-opacity="0.31"/>
+<g id="03 / RESULT" clip-path="url(#clip2_118_34)">
+<g id="ok glyph">
+<path id="Vector_3" d="M836 325L840 329L850 320" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#81E7A6"/>
+</g>
+<text id="03 / RESULT_2" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="860" y="330.625">03 / RESULT</tspan></text>
+</g>
+<text id="loaded / empty_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="833" y="368.045">loaded / empty</tspan></text>
+<text id="hasLoaded: true" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="833" y="397.375">hasLoaded: true</tspan></text>
+<text id="isLoading: false_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="833" y="424.375">isLoading: false</tspan></text>
+<text id="isRefreshing: false_3" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="833" y="451.375">isRefreshing: false</tspan></text>
+<text id="failure: none_3" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="833" y="478.375">failure: none</tspan></text>
+</g>
+<g id="refreshing" filter="url(#filter3_d_118_34)">
+<rect x="1186" y="300" width="350" height="199" rx="15" fill="#121A33"/>
+<rect x="1186.5" y="300.5" width="349" height="198" rx="14.5" stroke="#68DAEC" stroke-opacity="0.31"/>
+<g id="04 / RELOAD" clip-path="url(#clip3_118_34)">
+<g id="cyan glyph">
+<path id="Vector_4" d="M1210 320C1210 316 1224 316 1224 320M1210 320C1210 324 1224 324 1224 320M1210 320V325M1224 320V325M1210 325V330C1210 334 1224 334 1224 330V325M1210 325C1210 329 1224 329 1224 325" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="04 / RELOAD_2" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1234" y="330.625">04 / RELOAD</tspan></text>
+</g>
+<text id="refreshing_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="1207" y="368.045">refreshing</tspan></text>
+<text id="hasLoaded: true_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1207" y="397.375">hasLoaded: true</tspan></text>
+<text id="isLoading: false_3" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1207" y="424.375">isLoading: false</tspan></text>
+<text id="isRefreshing: true" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1207" y="451.375">isRefreshing: true</tspan></text>
+<text id="failure: none_4" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1207" y="478.375">failure: none</tspan></text>
+</g>
+<g id="Direction connector">
+<path id="Vector_5" d="M418 388H434" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+<path id="Vector_6" d="M426 393L434 388L426 383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+</g>
+<g id="Direction connector_2">
+<path id="Vector_7" d="M792 388H808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+<path id="Vector_8" d="M800 393L808 388L800 383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+</g>
+<g id="Direction connector_3">
+<path id="Vector_9" d="M1166 388H1182" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+<path id="Vector_10" d="M1174 393L1182 388L1174 383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#7589AC"/>
+</g>
+<g id="Direction connector_4">
+<path id="Vector_11" d="M1361 295V271H987V294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#81E7A6"/>
+<path id="Vector_12" d="M982 286L987 294L992 286" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#81E7A6"/>
+</g>
+<text id="SUCCESS RETURNS TO RESULT" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1064" y="262.375">SUCCESS RETURNS TO RESULT</tspan></text>
+<text id="02 / FAILURE &#38; RETRY" fill="#FF909B" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="574.375">02 / FAILURE &#38; RETRY</tspan></text>
+<g id="Direction connector_5">
+<path id="Vector_13" d="M613 506V545H419V584" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+<path id="Vector_14" d="M414 576L419 584L424 576" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+</g>
+<g id="Direction connector_6">
+<path id="Vector_15" d="M1361 506V545H1181V584" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+<path id="Vector_16" d="M1176 576L1181 584L1186 576" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+</g>
+<g id="error / retry" filter="url(#filter4_d_118_34)">
+<rect x="64" y="592" width="710" height="200" rx="15" fill="#121A33"/>
+<rect x="64.5" y="592.5" width="709" height="199" rx="14.5" stroke="#FF909B" stroke-opacity="0.31"/>
+<g id="FIRST LOAD FAILED" clip-path="url(#clip4_118_34)">
+<g id="err glyph">
+<path id="Vector_17" d="M95 615V619M95 621V621.1M95 610L103 624H87L95 610Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+</g>
+<text id="FIRST LOAD FAILED_2" fill="#FF909B" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="622.625">FIRST LOAD FAILED</tspan></text>
+</g>
+<text id="error / retry_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="85" y="660.045">error / retry</tspan></text>
+<text id="hasLoaded: false isLoading: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="689.375">hasLoaded: false    isLoading: false</tspan></text>
+<text id="isRefreshing: false failure: set" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="716.375">isRefreshing: false failure: set</tspan></text>
+<text id="No prior result. Retry starts loading again." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" letter-spacing="0em"><tspan x="85" y="743.545">No prior result. Retry starts loading again.</tspan></text>
+</g>
+<g id="error / retry_3" filter="url(#filter5_d_118_34)">
+<rect x="826" y="592" width="710" height="200" rx="15" fill="#121A33"/>
+<rect x="826.5" y="592.5" width="709" height="199" rx="14.5" stroke="#FF909B" stroke-opacity="0.31"/>
+<g id="REFRESH FAILED" clip-path="url(#clip5_118_34)">
+<g id="err glyph_2">
+<path id="Vector_18" d="M857 615V619M857 621V621.1M857 610L865 624H849L857 610Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
+</g>
+<text id="REFRESH FAILED_2" fill="#FF909B" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="874" y="622.625">REFRESH FAILED</tspan></text>
+</g>
+<text id="error / retry_4" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="847" y="660.045">error / retry</tspan></text>
+<text id="hasLoaded: true isLoading: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="847" y="689.375">hasLoaded: true     isLoading: false</tspan></text>
+<text id="isRefreshing: false failure: set_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="847" y="716.375">isRefreshing: false failure: set</tspan></text>
+<text id="Keep existing content. Retry starts refreshing again." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" letter-spacing="0em"><tspan x="847" y="743.545">Keep existing content. Retry starts refreshing again.</tspan></text>
+</g>
+<g id="EMPTY IS A RESULT" filter="url(#filter6_d_118_34)">
+<rect x="64" y="807" width="1472" height="69" rx="15" fill="#121A33"/>
+<rect x="64.5" y="807.5" width="1471" height="68" rx="14.5" stroke="#81E7A6" stroke-opacity="0.31"/>
+<g id="EMPTY IS A RESULT_2" clip-path="url(#clip6_118_34)">
+<g id="ok glyph_2">
+<path id="Vector_19" d="M88 841.5L92 845.5L102 836.5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#81E7A6"/>
+</g>
+<text id="EMPTY IS A RESULT_3" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="847.125">EMPTY IS A RESULT</tspan></text>
+</g>
+<text id="hasLoaded is true even when no catalog groups are returned." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="21" font-weight="500" letter-spacing="0em"><tspan x="287" y="849.136">hasLoaded is true even when no catalog groups are returned.</tspan></text>
+</g>
+</g>
+<g id="Edition footer">
+<rect id="Footer rule" x="64" y="906" width="1472" height="1" fill="#293650"/>
+<text id="FLUTTER CATALOG / TECHNICAL DIAGRAMS" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="64" y="945.625">FLUTTER CATALOG / TECHNICAL DIAGRAMS</tspan></text>
+<rect id="Sequence 1" x="754" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 2" x="775" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 3" x="796" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 4" x="817" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 5" x="838" y="937" width="15" height="4" rx="2" fill="#81E7A6"/>
+<text id="05 / 05" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1464" y="945.375">05 / 05</tspan></text>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_118_34" x="49" y="290" width="380" height="229" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter1_d_118_34" x="423" y="290" width="380" height="229" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter2_d_118_34" x="797" y="290" width="380" height="229" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter3_d_118_34" x="1171" y="290" width="380" height="229" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter4_d_118_34" x="49" y="582" width="740" height="230" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter5_d_118_34" x="811" y="582" width="740" height="230" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<filter id="filter6_d_118_34" x="49" y="797" width="1502" height="99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_34"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_34" result="shape"/>
+</filter>
+<clipPath id="clip0_118_34">
+<rect width="117" height="20" fill="white" transform="translate(85 315)"/>
+</clipPath>
+<clipPath id="clip1_118_34">
+<rect width="189" height="20" fill="white" transform="translate(459 315)"/>
+</clipPath>
+<clipPath id="clip2_118_34">
+<rect width="126" height="20" fill="white" transform="translate(833 315)"/>
+</clipPath>
+<clipPath id="clip3_118_34">
+<rect width="126" height="20" fill="white" transform="translate(1207 315)"/>
+</clipPath>
+<clipPath id="clip4_118_34">
+<rect width="180" height="20" fill="white" transform="translate(85 607)"/>
+</clipPath>
+<clipPath id="clip5_118_34">
+<rect width="153" height="20" fill="white" transform="translate(847 607)"/>
+</clipPath>
+<clipPath id="clip6_118_34">
+<rect width="180" height="20" fill="white" transform="translate(85 831.5)"/>
+</clipPath>
+</defs>
+</svg>

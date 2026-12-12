@@ -22,6 +22,9 @@ The feature does not sign in the user or determine the current identity. A chang
 
 The host supplies the group-tap callback and decides how to navigate to the selected group's catalog page.
 
+
+
+![Catalog Browse Flow](diagrams/catalog-browse-flow.svg)
 ## 3. Browse a group's catalog items
 
 1. The user selects a group.
@@ -67,6 +70,8 @@ The feature boundary is responsible for initiating the initial favorites load. `
 7. `BlocSelector` rebuilds only the favorite control(s) whose selected values changed.
 
 The exact rollback behavior after a failed write and the remote synchronization retry policy must be taken from the implementation. The metadata supports a future synchronization pass but is not proof of a background worker.
+
+![Favorite Mutation Flow](diagrams/favorite-mutation-flow.svg)
 
 ## 7. Offline and remote-refresh behavior
 

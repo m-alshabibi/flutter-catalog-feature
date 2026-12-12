@@ -1,0 +1,354 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Navigation &#38; Ownership">
+<rect width="1600" height="1000" fill="#0B1020"/>
+<g id="Masthead">
+<rect id="Series mark" x="64" y="55" width="34" height="29" rx="6" fill="#FFB478"/>
+<text id="06" fill="#0B1020" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="71" y="75.5">06</tspan></text>
+<text id="FLUTTER CATALOG FEATURE" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="113" y="75.25">FLUTTER CATALOG FEATURE</tspan></text>
+<text id="INTEGRATION MAP" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="1374" y="75.25">INTEGRATION MAP</tspan></text>
+<text id="Navigation &#38; Ownership_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="64" y="165.682">Navigation &#38; Ownership</tspan></text>
+<text id="The host owns navigation and authentication. The feature receives userId and provides reusable catalog functionality." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" letter-spacing="0em"><tspan x="66" y="212.091">The host owns navigation and authentication. The feature receives userId and provides reusable catalog functionality.</tspan></text>
+</g>
+<g id="Navigation paths">
+<text id="01 / HOST-OWNED NAVIGATION" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="259.375">01 / HOST-OWNED NAVIGATION</tspan></text>
+<g id="Catalog" filter="url(#filter0_d_125_2)">
+<rect x="64" y="283" width="210" height="88" rx="15" fill="#121A33"/>
+<rect x="64.5" y="283.5" width="209" height="87" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="ENTRY" clip-path="url(#clip0_125_2)">
+<g id="blue glyph">
+<path id="Vector" d="M92 315H98M95 312V315M88 302H102V312H88V302Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="ENTRY_2" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="313.625">ENTRY</tspan></text>
+</g>
+<text id="Catalog_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="600" letter-spacing="0em"><tspan x="85" y="350.182">Catalog</tspan></text>
+</g>
+<g id="Select Group" filter="url(#filter1_d_125_2)">
+<rect x="313" y="283" width="206" height="88" rx="15" fill="#121A33"/>
+<rect x="313.5" y="283.5" width="205" height="87" rx="14.5" stroke="#FFB478" stroke-opacity="0.31"/>
+<g id="SELECTION" clip-path="url(#clip1_125_2)">
+<g id="orange glyph">
+<path id="Vector_2" d="M342 315V310H346V315M337 307L344 301L351 307V315H337V307Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="SELECTION_2" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="361" y="313.625">SELECTION</tspan></text>
+</g>
+<text id="Select Group_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="23" font-weight="600" letter-spacing="0em"><tspan x="334" y="345.364">Select Group</tspan></text>
+</g>
+<g id="GroupCatalogPage" filter="url(#filter2_d_125_2)">
+<rect x="558" y="283" width="302" height="88" rx="15" fill="#121A33"/>
+<rect x="558.5" y="283.5" width="301" height="87" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="PAGE" clip-path="url(#clip2_125_2)">
+<g id="blue glyph_2">
+<path id="Vector_3" d="M586 315H592M589 312V315M582 302H596V312H582V302Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="PAGE_2" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="606" y="313.625">PAGE</tspan></text>
+</g>
+<text id="GroupCatalogPage_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="600" letter-spacing="0em"><tspan x="579" y="350.182">GroupCatalogPage</tspan></text>
+</g>
+<g id="Select Item" filter="url(#filter3_d_125_2)">
+<rect x="899" y="283" width="239" height="88" rx="15" fill="#121A33"/>
+<rect x="899.5" y="283.5" width="238" height="87" rx="14.5" stroke="#FFB478" stroke-opacity="0.31"/>
+<g id="SELECTION_3" clip-path="url(#clip3_125_2)">
+<g id="orange glyph_2">
+<path id="Vector_4" d="M928 315V310H932V315M923 307L930 301L937 307V315H923V307Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="SELECTION_4" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="947" y="313.625">SELECTION</tspan></text>
+</g>
+<text id="Select Item_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="23" font-weight="600" letter-spacing="0em"><tspan x="920" y="345.364">Select Item</tspan></text>
+</g>
+<g id="FavoritesPage" filter="url(#filter4_d_125_2)">
+<rect x="64" y="393" width="210" height="88" rx="15" fill="#121A33"/>
+<rect x="64.5" y="393.5" width="209" height="87" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="ENTRY_3" clip-path="url(#clip4_125_2)">
+<g id="blue glyph_3">
+<path id="Vector_5" d="M92 425H98M95 422V425M88 412H102V422H88V412Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="ENTRY_4" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="423.625">ENTRY</tspan></text>
+</g>
+<text id="FavoritesPage_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" font-weight="600" letter-spacing="0em"><tspan x="85" y="457.091">FavoritesPage</tspan></text>
+</g>
+<g id="Select Favorite Item" filter="url(#filter5_d_125_2)">
+<rect x="313" y="393" width="306" height="88" rx="15" fill="#121A33"/>
+<rect x="313.5" y="393.5" width="305" height="87" rx="14.5" stroke="#FFB478" stroke-opacity="0.31"/>
+<g id="SELECTION_5" clip-path="url(#clip5_125_2)">
+<g id="orange glyph_3">
+<path id="Vector_6" d="M342 425V420H346V425M337 417L344 411L351 417V425H337V417Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="SELECTION_6" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="361" y="423.625">SELECTION</tspan></text>
+</g>
+<text id="Select Favorite Item_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="23" font-weight="600" letter-spacing="0em"><tspan x="334" y="455.364">Select Favorite Item</tspan></text>
+</g>
+<g id="CatalogItemDetailsPage" filter="url(#filter6_d_125_2)">
+<rect x="1177" y="283" width="359" height="198" rx="15" fill="#121A33"/>
+<rect x="1177.5" y="283.5" width="358" height="197" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="SHARED DESTINATION" clip-path="url(#clip6_125_2)">
+<g id="blue glyph_4">
+<path id="Vector_7" d="M1205 371H1211M1208 368V371M1201 358H1215V368H1201V358Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="SHARED DESTINATION_2" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1225" y="369.625">SHARED DESTINATION</tspan></text>
+</g>
+<text id="CatalogItemDetailsPage_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="27" font-weight="600" letter-spacing="0em"><tspan x="1198" y="405.318">CatalogItemDetailsPage</tspan></text>
+</g>
+<g id="Host route connector">
+<path id="Vector_8" d="M278 327H308M300 332L308 327L300 322" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<g id="Host route connector_2">
+<path id="Vector_9" d="M523 327H553M545 332L553 327L545 322" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<g id="Host route connector_3">
+<path id="Vector_10" d="M864 327H894M886 332L894 327L886 322" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<g id="Host route connector_4">
+<path id="Vector_11" d="M1142 327H1172M1164 332L1172 327L1164 322" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<g id="Host route connector_5">
+<path id="Vector_12" d="M278 437H308M300 442L308 437L300 432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<g id="Host route connector_6">
+<path id="Vector_13" d="M623 437H1172M1164 442L1172 437L1164 432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="HOST OPENS THE SAME DETAILS PAGE" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="714" y="419.375">HOST OPENS THE SAME DETAILS PAGE</tspan></text>
+</g>
+<g id="Ownership and handoff">
+<text id="02 / RESPONSIBILITIES" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="540.375">02 / RESPONSIBILITIES</tspan></text>
+<g id="Host Application" filter="url(#filter7_d_125_2)">
+<rect x="64" y="561" width="716" height="235" rx="15" fill="#121A33"/>
+<rect x="64.5" y="561.5" width="715" height="234" rx="14.5" stroke="#FFB478" stroke-opacity="0.31"/>
+<g id="OWNS" clip-path="url(#clip7_125_2)">
+<g id="orange glyph_4">
+<path id="Vector_14" d="M93 595V590H97V595M88 587L95 581L102 587V595H88V587Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="OWNS_2" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="593.625">OWNS</tspan></text>
+</g>
+<text id="Host Application_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="85" y="633.045">Host Application</tspan></text>
+<g id="Responsibilities" clip-path="url(#clip8_125_2)">
+<g id="User identity and authentication integration" clip-path="url(#clip9_125_2)">
+<text id="&#226;&#128;&#162;" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="666.682">&#x2022;</tspan></text>
+<text id="User identity and authentication integration_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="104" y="668.5">User identity and authentication integration</tspan></text>
+</g>
+<g id="API base URL and environment" clip-path="url(#clip10_125_2)">
+<text id="&#226;&#128;&#162;_2" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="695.682">&#x2022;</tspan></text>
+<text id="API base URL and environment_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="104" y="697.5">API base URL and environment</tspan></text>
+</g>
+<g id="App navigation and routes" clip-path="url(#clip11_125_2)">
+<text id="&#226;&#128;&#162;_3" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="724.682">&#x2022;</tspan></text>
+<text id="App navigation and routes_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="104" y="726.5">App navigation and routes</tspan></text>
+</g>
+<g id="Host-specific actions" clip-path="url(#clip12_125_2)">
+<text id="&#226;&#128;&#162;_4" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="85" y="753.682">&#x2022;</tspan></text>
+<text id="Host-specific actions_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="104" y="755.5">Host-specific actions</tspan></text>
+</g>
+</g>
+</g>
+<g id="Catalog Feature" filter="url(#filter8_d_125_2)">
+<rect x="820" y="561" width="716" height="235" rx="15" fill="#121A33"/>
+<rect x="820.5" y="561.5" width="715" height="234" rx="14.5" stroke="#85AEFF" stroke-opacity="0.31"/>
+<g id="PROVIDES" clip-path="url(#clip13_125_2)">
+<g id="blue glyph_5">
+<path id="Vector_15" d="M848 595H854M851 592V595M844 582H858V592H844V582Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#85AEFF"/>
+</g>
+<text id="PROVIDES_2" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="868" y="593.625">PROVIDES</tspan></text>
+</g>
+<text id="Catalog Feature_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="841" y="633.045">Catalog Feature</tspan></text>
+<g id="Responsibilities_2" clip-path="url(#clip14_125_2)">
+<g id="Catalog and favorites state" clip-path="url(#clip15_125_2)">
+<text id="&#226;&#128;&#162;_5" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="841" y="666.682">&#x2022;</tspan></text>
+<text id="Catalog and favorites state_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="860" y="668.5">Catalog and favorites state</tspan></text>
+</g>
+<g id="Reusable pages and widgets" clip-path="url(#clip16_125_2)">
+<text id="&#226;&#128;&#162;_6" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="841" y="695.682">&#x2022;</tspan></text>
+<text id="Reusable pages and widgets_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="860" y="697.5">Reusable pages and widgets</tspan></text>
+</g>
+<g id="Local persistence and data repositories" clip-path="url(#clip17_125_2)">
+<text id="&#226;&#128;&#162;_7" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="841" y="724.682">&#x2022;</tspan></text>
+<text id="Local persistence and data repositories_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="860" y="726.5">Local persistence and data repositories</tspan></text>
+</g>
+<g id="Loading, empty, and error states" clip-path="url(#clip18_125_2)">
+<text id="&#226;&#128;&#162;_8" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="841" y="753.682">&#x2022;</tspan></text>
+<text id="Loading, empty, and error states_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="860" y="755.5">Loading, empty, and error states</tspan></text>
+</g>
+<g id="Callbacks to the host" clip-path="url(#clip19_125_2)">
+<text id="&#226;&#128;&#162;_9" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="841" y="782.682">&#x2022;</tspan></text>
+<text id="Callbacks to the host_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" letter-spacing="0em"><tspan x="860" y="784.5">Callbacks to the host</tspan></text>
+</g>
+</g>
+</g>
+<g id="Integration handoff" filter="url(#filter9_d_125_2)">
+<rect x="64" y="803" width="1472" height="69" rx="15" fill="#121A33"/>
+<rect x="64.5" y="803.5" width="1471" height="68" rx="14.5" stroke="#FFB478" stroke-opacity="0.31"/>
+<g id="Integration handoff_2" clip-path="url(#clip20_125_2)">
+<g id="orange glyph_5">
+<path id="Vector_16" d="M93 844.5V839.5H97V844.5M88 836.5L95 830.5L102 836.5V844.5H88V836.5Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB478"/>
+</g>
+<text id="INTEGRATION HANDOFF" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="843.125">INTEGRATION HANDOFF</tspan></text>
+</g>
+<text id="Host passes userId to the feature. The feature sends selection callbacks to the host." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="21" font-weight="500" letter-spacing="0em"><tspan x="305" y="845.136">Host passes userId to the feature. The feature sends selection callbacks to the host.</tspan></text>
+</g>
+</g>
+<g id="Edition footer">
+<rect id="Footer rule" x="64" y="906" width="1472" height="1" fill="#293650"/>
+<text id="FLUTTER CATALOG / TECHNICAL DIAGRAMS" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="64" y="945.625">FLUTTER CATALOG / TECHNICAL DIAGRAMS</tspan></text>
+<rect id="Sequence 1" x="744" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 2" x="765" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 3" x="786" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 4" x="807" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 5" x="828" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<text id="06 / 06" fill="#FFB478" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1464" y="945.375">06 / 06</tspan></text>
+<rect id="Sequence 6" x="849" y="937" width="15" height="4" rx="2" fill="#FFB478"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_125_2" x="49" y="273" width="240" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter1_d_125_2" x="298" y="273" width="236" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter2_d_125_2" x="543" y="273" width="332" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter3_d_125_2" x="884" y="273" width="269" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter4_d_125_2" x="49" y="383" width="240" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter5_d_125_2" x="298" y="383" width="336" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter6_d_125_2" x="1162" y="273" width="389" height="228" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter7_d_125_2" x="49" y="551" width="746" height="265" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter8_d_125_2" x="805" y="551" width="746" height="265" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<filter id="filter9_d_125_2" x="49" y="793" width="1502" height="99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_125_2"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_125_2" result="shape"/>
+</filter>
+<clipPath id="clip0_125_2">
+<rect width="72" height="20" fill="white" transform="translate(85 298)"/>
+</clipPath>
+<clipPath id="clip1_125_2">
+<rect width="108" height="20" fill="white" transform="translate(334 298)"/>
+</clipPath>
+<clipPath id="clip2_125_2">
+<rect width="63" height="20" fill="white" transform="translate(579 298)"/>
+</clipPath>
+<clipPath id="clip3_125_2">
+<rect width="108" height="20" fill="white" transform="translate(920 298)"/>
+</clipPath>
+<clipPath id="clip4_125_2">
+<rect width="72" height="20" fill="white" transform="translate(85 408)"/>
+</clipPath>
+<clipPath id="clip5_125_2">
+<rect width="108" height="20" fill="white" transform="translate(334 408)"/>
+</clipPath>
+<clipPath id="clip6_125_2">
+<rect width="189" height="20" fill="white" transform="translate(1198 354)"/>
+</clipPath>
+<clipPath id="clip7_125_2">
+<rect width="63" height="20" fill="white" transform="translate(85 578)"/>
+</clipPath>
+<clipPath id="clip8_125_2">
+<rect width="471" height="114" fill="white" transform="translate(85 647)"/>
+</clipPath>
+<clipPath id="clip9_125_2">
+<rect width="471" height="27" fill="white" transform="translate(85 647)"/>
+</clipPath>
+<clipPath id="clip10_125_2">
+<rect width="340" height="27" fill="white" transform="translate(85 676)"/>
+</clipPath>
+<clipPath id="clip11_125_2">
+<rect width="292" height="27" fill="white" transform="translate(85 705)"/>
+</clipPath>
+<clipPath id="clip12_125_2">
+<rect width="240" height="27" fill="white" transform="translate(85 734)"/>
+</clipPath>
+<clipPath id="clip13_125_2">
+<rect width="99" height="20" fill="white" transform="translate(841 578)"/>
+</clipPath>
+<clipPath id="clip14_125_2">
+<rect width="429" height="143" fill="white" transform="translate(841 647)"/>
+</clipPath>
+<clipPath id="clip15_125_2">
+<rect width="300" height="27" fill="white" transform="translate(841 647)"/>
+</clipPath>
+<clipPath id="clip16_125_2">
+<rect width="318" height="27" fill="white" transform="translate(841 676)"/>
+</clipPath>
+<clipPath id="clip17_125_2">
+<rect width="429" height="27" fill="white" transform="translate(841 705)"/>
+</clipPath>
+<clipPath id="clip18_125_2">
+<rect width="358" height="27" fill="white" transform="translate(841 734)"/>
+</clipPath>
+<clipPath id="clip19_125_2">
+<rect width="239" height="27" fill="white" transform="translate(841 763)"/>
+</clipPath>
+<clipPath id="clip20_125_2">
+<rect width="198" height="20" fill="white" transform="translate(85 827.5)"/>
+</clipPath>
+</defs>
+</svg>

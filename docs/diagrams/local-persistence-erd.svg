@@ -1,0 +1,200 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="04 &#194;&#183; Local Persistence ERD">
+<rect width="1600" height="1000" fill="#0B1020"/>
+<g id="Masthead">
+<rect id="Series mark" x="64" y="55" width="34" height="29" rx="6" fill="#68DAEC"/>
+<text id="04" fill="#0B1020" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="71" y="75.5">04</tspan></text>
+<text id="FLUTTER CATALOG FEATURE" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="113" y="75.25">FLUTTER CATALOG FEATURE</tspan></text>
+<text id="DATA MODEL" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="1428" y="75.25">DATA MODEL</tspan></text>
+<text id="Local Persistence ERD" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="64" y="165.682">Local Persistence ERD</tspan></text>
+<text id="Three Drift tables connect catalog groups, items and user-specific favorites." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" letter-spacing="0em"><tspan x="66" y="212.091">Three Drift tables connect catalog groups, items and user-specific favorites.</tspan></text>
+</g>
+<g id="Diagram">
+<text id="DRIFT / RELATIONAL MODEL" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="306.375">DRIFT / RELATIONAL MODEL</tspan></text>
+<g id="GROUPS" filter="url(#filter0_d_118_26)">
+<rect x="64" y="363" width="418" height="357" rx="15" fill="#121A33"/>
+<rect x="64.5" y="363.5" width="417" height="356" rx="14.5" stroke="#68DAEC" stroke-opacity="0.31"/>
+<g id="01 / GROUP" clip-path="url(#clip0_118_26)">
+<g id="cyan glyph">
+<path id="Vector" d="M90 386C90 382 104 382 104 386M90 386C90 390 104 390 104 386M90 386V391M104 386V391M90 391V396C90 400 104 400 104 396V391M90 391C90 395 104 395 104 391" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="01 / GROUP_2" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="114" y="396.625">01 / GROUP</tspan></text>
+</g>
+<text id="GROUPS_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="30" font-weight="500" letter-spacing="0em"><tspan x="87" y="440.75">GROUPS</tspan></text>
+<rect id="Table header rule" x="87" y="458" width="374" height="1" fill="#293650"/>
+<g id="id">
+<g id="Key role">
+<rect x="87" y="472.5" width="77" height="26" rx="6" fill="#C0A3FF" fill-opacity="0.14"/>
+<text id="PK" fill="#C0A3FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="117" y="490.75">PK</tspan></text>
+</g>
+<text id="id_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="176" y="493">id</tspan></text>
+<text id="ID" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="443" y="491.125">ID</tspan></text>
+</g>
+<g id="name">
+<text id="name_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="176" y="537">name</tspan></text>
+<text id="TEXT" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="425" y="535.125">TEXT</tspan></text>
+</g>
+</g>
+<g id="CATALOG_ITEMS" filter="url(#filter1_d_118_26)">
+<rect x="591" y="363" width="418" height="357" rx="15" fill="#121A33"/>
+<rect x="591.5" y="363.5" width="417" height="356" rx="14.5" stroke="#68DAEC" stroke-opacity="0.31"/>
+<g id="02 / ITEM" clip-path="url(#clip1_118_26)">
+<g id="cyan glyph_2">
+<path id="Vector_2" d="M617 386C617 382 631 382 631 386M617 386C617 390 631 390 631 386M617 386V391M631 386V391M617 391V396C617 400 631 400 631 396V391M617 391C617 395 631 395 631 391" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="02 / ITEM_2" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="641" y="396.625">02 / ITEM</tspan></text>
+</g>
+<text id="CATALOG_ITEMS_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="30" font-weight="500" letter-spacing="0em"><tspan x="614" y="440.75">CATALOG_ITEMS</tspan></text>
+<rect id="Table header rule_2" x="614" y="458" width="374" height="1" fill="#293650"/>
+<g id="id_3">
+<g id="Key role_2">
+<rect x="614" y="472.5" width="77" height="26" rx="6" fill="#C0A3FF" fill-opacity="0.14"/>
+<text id="PK_2" fill="#C0A3FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="644" y="490.75">PK</tspan></text>
+</g>
+<text id="id_4" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="703" y="493">id</tspan></text>
+<text id="ID_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="970" y="491.125">ID</tspan></text>
+</g>
+<g id="groupId">
+<g id="Key role_3">
+<rect x="614" y="516.5" width="77" height="26" rx="6" fill="#68DAEC" fill-opacity="0.14"/>
+<text id="FK" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="644" y="534.75">FK</tspan></text>
+</g>
+<text id="groupId_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="703" y="537">groupId</tspan></text>
+<text id="ID_3" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="970" y="535.125">ID</tspan></text>
+</g>
+<g id="name_3">
+<text id="name_4" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="703" y="581">name</tspan></text>
+<text id="TEXT_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="952" y="579.125">TEXT</tspan></text>
+</g>
+</g>
+<g id="FAVORITES" filter="url(#filter2_d_118_26)">
+<rect x="1118" y="363" width="418" height="357" rx="15" fill="#121A33"/>
+<rect x="1118.5" y="363.5" width="417" height="356" rx="14.5" stroke="#68DAEC" stroke-opacity="0.31"/>
+<g id="03 / USER FAVORITE" clip-path="url(#clip2_118_26)">
+<g id="cyan glyph_3">
+<path id="Vector_3" d="M1144 386C1144 382 1158 382 1158 386M1144 386C1144 390 1158 390 1158 386M1144 386V391M1158 386V391M1144 391V396C1144 400 1158 400 1158 396V391M1144 391C1144 395 1158 395 1158 391" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="03 / USER FAVORITE_2" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1168" y="396.625">03 / USER FAVORITE</tspan></text>
+</g>
+<text id="FAVORITES_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="30" font-weight="500" letter-spacing="0em"><tspan x="1141" y="440.75">FAVORITES</tspan></text>
+<rect id="Table header rule_3" x="1141" y="458" width="374" height="1" fill="#293650"/>
+<g id="userId">
+<g id="Key role_4">
+<rect x="1141" y="472.5" width="77" height="26" rx="6" fill="#C0A3FF" fill-opacity="0.14"/>
+<text id="PK_3" fill="#C0A3FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1171" y="490.75">PK</tspan></text>
+</g>
+<text id="userId_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="1230" y="493">userId</tspan></text>
+<text id="ID_4" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1497" y="491.125">ID</tspan></text>
+</g>
+<g id="catalogItemId">
+<g id="Key role_5">
+<rect x="1141" y="516.5" width="77" height="26" rx="6" fill="#C0A3FF" fill-opacity="0.14"/>
+<text id="PK/FK" fill="#C0A3FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1158.5" y="534.75">PK/FK</tspan></text>
+</g>
+<text id="catalogItemId_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="1230" y="537">catalogItemId</tspan></text>
+<text id="ID_5" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1497" y="535.125">ID</tspan></text>
+</g>
+<g id="isSynced">
+<text id="isSynced_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="1230" y="581">isSynced</tspan></text>
+<text id="BOOL" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1479" y="579.125">BOOL</tspan></text>
+</g>
+<g id="isDeleted">
+<text id="isDeleted_2" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="1230" y="625">isDeleted</tspan></text>
+<text id="BOOL_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="1479" y="623.125">BOOL</tspan></text>
+</g>
+</g>
+<g id="One-to-many relationship">
+<path id="Vector_4" d="M483 516H590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<g id="One">
+<path id="Vector_5" d="M497 509V523" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<g id="Many">
+<path id="Vector_6" d="M576 508L563 516L576 524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="1:N" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="510" y="501.375">1:N</tspan></text>
+<g id="One-to-many relationship_2">
+<path id="Vector_7" d="M1010 516H1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<g id="One_2">
+<path id="Vector_8" d="M1024 509V523" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<g id="Many_2">
+<path id="Vector_9" d="M1103 508L1090 516L1103 524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#68DAEC"/>
+</g>
+<text id="1:N_2" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1037" y="501.375">1:N</tspan></text>
+<g id="USER-SPECIFIC" filter="url(#filter3_d_118_26)">
+<rect x="64" y="750" width="1472" height="69" rx="15" fill="#121A33"/>
+<rect x="64.5" y="750.5" width="1471" height="68" rx="14.5" stroke="#C0A3FF" stroke-opacity="0.31"/>
+<g id="USER-SPECIFIC_2" clip-path="url(#clip3_118_26)">
+<g id="violet glyph">
+<path id="Vector_10" d="M88 780.5V788.5L95 792.5L102 788.5V780.5L95 776.5L88 780.5ZM102 780.5L95 784.5M95 792.5V784.5M88 780.5L95 784.5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#C0A3FF"/>
+</g>
+<text id="USER-SPECIFIC_3" fill="#C0A3FF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="112" y="790.125">USER-SPECIFIC</tspan></text>
+</g>
+<text id="Composite key: (userId, catalogItemId). One favorite per user and item." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="21" font-weight="500" letter-spacing="0em"><tspan x="251" y="792.136">Composite key: (userId, catalogItemId). One favorite per user and item.</tspan></text>
+</g>
+<text id="Illustrative field names and key choices; confirm against the Drift schema." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="19" letter-spacing="0em"><tspan x="64" y="854.409">Illustrative field names and key choices; confirm against the Drift schema.</tspan></text>
+</g>
+<g id="Edition footer">
+<rect id="Footer rule" x="64" y="906" width="1472" height="1" fill="#293650"/>
+<text id="FLUTTER CATALOG / TECHNICAL DIAGRAMS" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="64" y="945.625">FLUTTER CATALOG / TECHNICAL DIAGRAMS</tspan></text>
+<rect id="Sequence 1" x="754" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 2" x="775" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 3" x="796" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<rect id="Sequence 4" x="817" y="937" width="15" height="4" rx="2" fill="#68DAEC"/>
+<rect id="Sequence 5" x="838" y="937" width="11" height="4" rx="2" fill="#293650"/>
+<text id="04 / 05" fill="#68DAEC" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="1464" y="945.375">04 / 05</tspan></text>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_118_26" x="49" y="353" width="448" height="387" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_26" result="shape"/>
+</filter>
+<filter id="filter1_d_118_26" x="576" y="353" width="448" height="387" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_26" result="shape"/>
+</filter>
+<filter id="filter2_d_118_26" x="1103" y="353" width="448" height="387" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_26" result="shape"/>
+</filter>
+<filter id="filter3_d_118_26" x="49" y="740" width="1502" height="99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_118_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_118_26" result="shape"/>
+</filter>
+<clipPath id="clip0_118_26">
+<rect width="117" height="20" fill="white" transform="translate(87 381)"/>
+</clipPath>
+<clipPath id="clip1_118_26">
+<rect width="108" height="20" fill="white" transform="translate(614 381)"/>
+</clipPath>
+<clipPath id="clip2_118_26">
+<rect width="189" height="20" fill="white" transform="translate(1141 381)"/>
+</clipPath>
+<clipPath id="clip3_118_26">
+<rect width="144" height="20" fill="white" transform="translate(85 774.5)"/>
+</clipPath>
+</defs>
+</svg>

@@ -2,6 +2,8 @@
 
 ## 1. Approach
 
+![Cubit States](diagrams/cubit-state-model.svg)
+
 The feature uses Cubit from `flutter_bloc`. State transitions are explicit and are implemented with handwritten Dart state classes and `copyWith` methods. The current design does not use Freezed or Equatable for state generation/equality.
 
 The intent is to keep controller responsibilities page-sized or feature-sized, preserve predictable state transitions, and avoid introducing another abstraction unless a real requirement calls for it.

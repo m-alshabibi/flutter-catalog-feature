@@ -28,6 +28,8 @@ Drift is the local database layer. The agreed schema contains tables for:
 
 The database schema version recorded during development is **2**. Schema changes must be accompanied by a schema-version update and the appropriate migration strategy; do not change the version number without reviewing existing installations and migration tests.
 
+![Local Persistence ERD](diagrams/local-persistence-erd.svg)
+
 ### Favorite synchronization metadata
 
 The favorites table uses synchronization metadata:

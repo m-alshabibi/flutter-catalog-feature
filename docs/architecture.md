@@ -6,6 +6,8 @@ Flutter Catalog Feature is a reusable feature module that can be embedded in a F
 
 The module follows Clean Architecture. The purpose is to keep business rules independent from UI and infrastructure, make data sources replaceable, and give the host application a clear integration boundary.
 
+
+
 ## 2. High-level structure
 
 ```text
@@ -29,16 +31,10 @@ Catalog Feature
 │
 └── Dependency injection
 ```
-
 ### Dependency direction
 
-```text
-Presentation ───────► Domain ◄─────── Data
-       │                                │
-       └──── uses domain contracts       └──── implements domain contracts
+![Clean Architecture](diagrams/clean-architecture.svg)
 
-DI assembles the concrete implementations and presentation controllers.
-```
 
 The domain layer must not import presentation, Drift, Dio, or GetIt implementation details. Data-layer implementations depend on domain contracts. Presentation depends on domain abstractions and use cases rather than directly querying database tables or making HTTP requests.
 
