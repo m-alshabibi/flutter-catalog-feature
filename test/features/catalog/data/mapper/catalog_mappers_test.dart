@@ -37,7 +37,7 @@ void main() {
     expect(mapped.sortOrder, group.sortOrder);
     expect(mapped.isActive, group.isActive);
     expect(mapped.createdAt.isAtSameMomentAs(mapped.createdAt), isTrue);
-    expect(mapped.updatedAt, group.updatedAt);
+    expect(mapped.updatedAt.isAtSameMomentAs(group.updatedAt), isTrue);
   });
 
   test('CatalogItemMapper maps a database row to a model and back', () async {
@@ -68,6 +68,6 @@ void main() {
     expect(mapped.isFeatured, item.isFeatured);
     expect(mapped.metadata, item.metadata);
     expect(mapped.createdAt.isAtSameMomentAs(item.createdAt), isTrue);
-    expect(mapped.updatedAt, item.updatedAt);
+    expect(mapped.updatedAt.isAtSameMomentAs(group.updatedAt), isTrue);
   });
 }

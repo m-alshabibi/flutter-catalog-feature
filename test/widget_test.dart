@@ -49,17 +49,18 @@ void main() {
     await tester.pumpWidget(
       CatalogFeature(
         getIt: getIt,
-        userId: 'user-42',
+        userId: 'user-1',
         child: MaterialApp(
           home: CatalogPage(onGroupTap: (group) => selectedGroup = group),
         ),
       ),
     );
+
     await tester.pumpAndSettle();
 
     expect(find.text('Catalog'), findsOneWidget);
     expect(find.text('Books'), findsOneWidget);
-    expect(favorites.lastUserId, 'user-42');
+    expect(favorites.lastUserId, 'user-1');
 
     await tester.tap(find.text('Books'));
     await tester.pump();
