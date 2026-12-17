@@ -289,11 +289,12 @@ Based on the current parsing implementation, the server responses must follow th
 
 - Collection endpoints (`/catalog-items`, `/groups`, and `/favorites`) must return a JSON array directly.
 - The single-item endpoint (`/catalog-items/{id}`) must return a JSON object directly.
-- Required fields must be present and use compatible data types.
-- Nullable fields may contain `null`.
-- Date fields must contain values that can be parsed into `DateTime`. ISO 8601 is the recommended format.
+- Fields should use the types documented above; nullable fields may contain `null`.
+- Date fields should be ISO 8601 strings. Missing or unparseable nullable timestamps become `null`.
 - `gallery` must be an array of strings.
 - `metadata` must be a JSON object or `null`.
+
+The models apply defaults when keys are absent: string identifiers/names become empty strings; `sortOrder` becomes `0`; `isActive` becomes `true`; `isFeatured` becomes `false`; and `gallery` becomes an empty list. Missing or non-object `metadata` becomes `null`. These client defaults are not a substitute for valid server data. Values with incompatible JSON types may cause a cast error.
 
 The current implementation does not support wrapped response structures such as:
 
@@ -347,3 +348,12 @@ The current remote API integration relies on three primary resources:
 - **Favorites:** Retrieves a user's favorites, adds an item to favorites, and removes an item from favorites.
 
 This document represents the API contract expected by the current Flutter implementation. Any changes to endpoints, request parameters, response structures, or data fields should be reflected in the corresponding `RemoteDataSource` and `Model` implementations.
+
+## Implementation references
+
+- [Catalog item remote data source](../lib/features/catalog/data/datasources/remote/catalog_item_remote_data_source.dart)
+- [Group remote data source](../lib/features/catalog/data/datasources/remote/group_remote_data_source.dart)
+- [Favorite remote data source](../lib/features/catalog/data/datasources/remote/favorite_remote_data_source.dart)
+- [Catalog item model](../lib/features/catalog/data/models/catalog_item_model.dart)
+- [Group model](../lib/features/catalog/data/models/group_model.dart)
+- [Favorite model](../lib/features/catalog/data/models/favorite_model.dart)

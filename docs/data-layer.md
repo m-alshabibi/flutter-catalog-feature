@@ -18,7 +18,7 @@ Drift stores catalog and favorite data in SQLite. The database uses schema versi
 
 ![Current catalog entity relationship diagram](diagrams/erd.svg)
 
-This diagram is a logical model, not an exact schema drawing. Two details differ from the Drift declarations: `gallery` is stored by a newline-joining converter (not JSON), and the diagram omits the unique key on (`userId`, `catalogItemId`) in the favorites table. The table declarations remain authoritative.
+The diagram reflects the Drift schema: `gallery` is stored as SQLite `TEXT` through a newline-joining converter, and `favorites` has a unique key on (`userId`, `catalogItemId`). Boolean and date-time columns use SQLite `INTEGER` storage.
 
 | Table | Key fields and relationships |
 |---|---|

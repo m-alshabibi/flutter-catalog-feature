@@ -81,7 +81,7 @@
 <text x="140" y="742" class="name">sortOrder</text>
 <text x="340" y="742" class="type number">INTEGER</text>
 
-<text x="140" y="785" class="note">isActive · createdAt · updatedAt</text>
+<text x="140" y="785" class="note">isActive INTEGER · createdAt INTEGER · updatedAt INTEGER</text>
 
 <!-- CATALOG ITEM CORE -->
 <rect x="682" y="350" width="420" height="560" rx="14" fill="none" stroke="#42c9b0" stroke-width="2" opacity=".3" filter="url(#glow)"/>
@@ -110,21 +110,24 @@
 <rect x="704" y="618" width="382" height="43" rx="5" class="field2"/>
 <text x="724" y="646" class="name">shortDescription</text>
 <text x="915" y="646" class="type">TEXT</text>
+<text x="1015" y="646" class="nullable">NULL</text>
 
 <rect x="704" y="667" width="382" height="43" rx="5" class="field"/>
 <text x="724" y="695" class="name">longDescription</text>
 <text x="915" y="695" class="type">TEXT</text>
+<text x="1015" y="695" class="nullable">NULL</text>
 
 <rect x="704" y="716" width="382" height="43" rx="5" class="field2"/>
 <text x="724" y="744" class="name">imageUrl</text>
 <text x="915" y="744" class="type">TEXT</text>
+<text x="1015" y="744" class="nullable">NULL</text>
 
 <rect x="704" y="765" width="382" height="43" rx="5" class="field"/>
 <text x="724" y="793" class="name">gallery</text>
-<text x="915" y="793" class="type">JSON</text>
+<text x="915" y="793" class="type">TEXT</text>
 
-<text x="724" y="845" class="note">sortOrder · isActive · isFeatured</text>
-<text x="724" y="873" class="note">metadata · createdAt · updatedAt</text>
+<text x="724" y="845" class="note">sortOrder INTEGER · isActive INTEGER · isFeatured INTEGER</text>
+<text x="724" y="873" class="note">metadata TEXT NULL · createdAt INTEGER · updatedAt INTEGER</text>
 
 <!-- FAVORITES -->
 <rect x="1220" y="420" width="300" height="410" rx="12" class="entity"/>
@@ -147,8 +150,9 @@
 <rect x="1450" y="641" width="43" height="32" rx="16" class="fk"/>
 <text x="1471" y="663" text-anchor="middle" class="pilltext fktext">FK</text>
 
-<text x="1250" y="727" class="note">createdAt · updatedAt</text>
-<text x="1250" y="761" class="note">isSynced · isDeleted</text>
+<text x="1250" y="727" class="note">createdAt INTEGER · updatedAt INTEGER</text>
+<text x="1250" y="761" class="note">isSynced INTEGER · isDeleted INTEGER</text>
+<text x="1250" y="795" class="note">UNIQUE (userId, catalogItemId)</text>
 
 <!-- Relationship labels -->
 <text x="558" y="470" class="note">1 : N</text>
@@ -164,10 +168,8 @@
 <text x="485" y="989" text-anchor="middle" class="pilltext fktext">FK</text>
 <text x="515" y="990" class="legend">Foreign Key</text>
 <text x="680" y="990" class="type number">INTEGER</text>
-<text x="770" y="990" class="legend">Numeric</text>
-<text x="880" y="990" class="type bool">BOOLEAN</text>
-<text x="970" y="990" class="legend">Boolean</text>
-<text x="1080" y="990" class="type date">DATETIME</text>
-<text x="1185" y="990" class="legend">Date / Time</text>
-<text x="135" y="1020" class="note">Logical data model · Field storage types and constraints should be confirmed against the Drift schema.</text>
+<text x="770" y="990" class="legend">Numbers · Booleans · Date/time</text>
+<text x="1080" y="990" class="type">TEXT</text>
+<text x="1140" y="990" class="legend">Strings · Converted gallery</text>
+<text x="135" y="1020" class="note">SQLite storage types · Drift schema v2 · groupId and catalogItemId foreign keys use cascading deletes.</text>
 </svg>

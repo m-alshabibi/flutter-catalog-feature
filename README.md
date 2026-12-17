@@ -1,12 +1,8 @@
 # Flutter Catalog Feature
 
-**A reusable, offline-capable catalog feature module for Flutter applications.**
+**A reusable, offline-capable catalog feature for Flutter host applications.**
 
-Flutter Catalog Feature is a self-contained feature module for applications that need to present a catalog of groups and catalog items, show item details, and let users manage their favorites. It is designed to be integrated into an existing Flutter application rather than to act as a complete end-user product.
-
-The repository uses a Flutter package structure to make the feature easy to develop, test, version, and integrate. That packaging choice does not change the product's identity: the deliverable is a reusable feature module. The `example/` directory is a small host application demonstrating integration; it is not the feature's primary product.
-
-> **Project status:** This repository is a reusable feature module under active development. The documentation distinguishes current implementation from deferred or future work. Before a release, verify the relevant code and run the checks in [Testing](docs/testing.md).
+Flutter Catalog Feature provides catalog groups, item details, and user-specific favorites. It is a feature module, not a standalone application; `example/` demonstrates a host integration.
 
 ## What the feature provides
 
@@ -19,67 +15,7 @@ The repository uses a Flutter package structure to make the feature easy to deve
 
 The catalog content is managed externally. This feature does not provide an administration dashboard or content-authoring interface. It also does not implement authentication: the host application supplies the authenticated user's `userId`.
 
-## Core concepts
-
-| Concept | Responsibility |
-|---|---|
-| `GroupEntity` | Represents a catalog group. |
-| `CatalogItemEntity` | Represents an item belonging to one group through `groupId`. |
-| `FavoriteEntity` | Represents a user's favorite relationship to a catalog item. |
-| `CatalogFeature` | Provides the shared catalog and favorites Cubits to the feature's widget subtree. |
-| Host application | Owns authentication, app-level navigation, user context, and host-specific actions. |
-
-Favorites are deliberately modeled separately from catalog items. A catalog item is content; whether it is a favorite depends on the current user.
-
-## Architecture
-
-The feature follows Clean Architecture and separates presentation, domain, and data concerns.
-
-```text
-lib/
-└── features
-    └───catalog/
-        ├───data/
-        │   ├───datasources/
-        │   │   ├───local/
-        │   │   │   └───database/
-        │   │   │       └───tables/
-        │   │   └───remote/
-        │   ├───mapper/
-        │   ├───models/
-        │   └───repositories/
-        ├───domain/
-        │   ├───entities/
-        │   ├───models/
-        │   ├───repositories/
-        │   └───usecases/
-        └───presentation/
-            ├───components/
-            │   ├───common/
-            │   └───layout/
-            ├───controllers/
-            │   ├───base/
-            │   ├───catalog/
-            │   ├───catalog_item_details/
-            │   └───favorites/
-            ├───pages/
-            ├───scopes/
-            └───widgets/
-                ├───catalog_items/
-                ├───catalog_item_details/
-                ├───favorites/
-                └───groups/
-        ├───di/
-        └───common/
-
-```
-
-- **Presentation** contains pages, reusable widgets, Cubits, and their states.
-- **Domain** contains entities, repository contracts, and use cases. It does not depend on Flutter widgets or data-layer implementations.
-- **Data** contains local and remote data sources, data models, and repository implementations.
-- **DI** configures the feature's dependencies for the host application's `GetIt` container.
-
-See [Architecture](docs/architecture.md) for the dependency rules and component responsibilities.
+It follows Clean Architecture. The host owns authentication, app-level navigation, and host-specific actions; the feature receives the current `userId`.
 
 ## Main technologies
 
@@ -90,25 +26,10 @@ See [Architecture](docs/architecture.md) for the dependency rules and component 
 | Dependency injection | GetIt |
 | Local database | Drift |
 | HTTP client | Dio |
-| Connectivity abstraction | `connectivity_plus` through `NetworkInfo` |
+| Connectivity service | `connectivity_plus` via `NetworkInfo` (registered, but not used to gate requests) |
 | Result and error handling | `Result<T>` and failure types |
 
-The project intentionally uses handwritten state classes and `copyWith` rather than introducing code-generation-based state libraries for this feature.
-
-## Repository layout
-
-```text
-flutter-catalog-feature/
-├── lib/                  # Reusable feature module
-├── test/                 # Package and feature tests
-├── example/              # Small host application demonstrating integration
-├── docs/                 # Architecture, behavior, and integration documentation
-├── analysis_options.yaml
-├── pubspec.yaml
-└── README.md
-```
-
-The exact set of platform folders under `example/` depends on the platforms generated for the host application.
+See [Architecture](docs/architecture.md) and [Data layer](docs/data-layer.md) for implementation details.
 
 ## Run the example
 
@@ -134,7 +55,7 @@ flutter run \
   --dart-define=DEMO_USER_ID=demo-user-1
 ```
 
-The configured API URL must point to a reachable API implementation compatible with the feature's remote data sources. The project has used a FastAPI mock API during development; its endpoint contract should be kept in sync with the remote data sources.
+The API URL must point to a reachable server compatible with the feature's [API contract](docs/API_INTERFACE.md). No production backend is included.
 
 For web builds, make sure the Drift web worker and SQLite WebAssembly assets referenced by the project's `DriftWebOptions` are available from the web application's asset root. See [Data layer](docs/data-layer.md).
 
@@ -173,13 +94,14 @@ runApp(
 
 The snippet is illustrative: `openGroup` and `currentUserId` are owned by the host application, and imports should match the package's public API. The host application also owns navigation from a group to its items, from an item to its details, and any action that should open a host-specific screen.
 
-See [Integration guide](docs/integration-guide.md) for the full setup and lifecycle guidance.
+See the [Integration guide](docs/integration-guide.md) for setup and lifecycle guidance.
 
 ## Documentation
 
 - [Documentation index](docs/README.md)
 - [Architecture](docs/architecture.md)
 - [Data layer](docs/data-layer.md)
+- [API interface](docs/API_INTERFACE.md)
 - [State management](docs/state-management.md)
 - [Application flows](docs/application-flows.md)
 - [Integration guide](docs/integration-guide.md)
@@ -187,23 +109,6 @@ See [Integration guide](docs/integration-guide.md) for the full setup and lifecy
 - [Architecture decisions](docs/architecture-decisions.md)
 - [Roadmap and known limitations](docs/roadmap.md)
 
-## Design principles
+## Distribution status
 
-1. **Feature ownership:** catalog behavior belongs to the catalog feature; app-level concerns remain in the host application.
-2. **Dependency direction:** domain rules do not depend on Flutter, Drift, Dio, or GetIt.
-3. **Offline capability:** local persistence is a first-class part of data access, not an afterthought.
-4. **User-specific favorites:** favorite state is modeled as a relationship associated with `userId`.
-5. **Explicit state:** loading, refreshing, and failure states are represented explicitly.
-6. **Purposeful complexity:** technologies and abstractions are introduced to solve a real requirement, not merely to enlarge the stack.
-
-## Scope boundaries
-
-This repository is not intended to include:
-
-- Authentication or session management.
-- An admin dashboard or catalog content-authoring workflow.
-- A complete production backend.
-- A general-purpose pagination framework at this stage.
-- A promise of background synchronization independent of the host application's lifecycle.
-
-These boundaries are intentional and are described in more detail in [Architecture decisions](docs/architecture-decisions.md) and the [Roadmap](docs/roadmap.md).
+The package is not configured for pub.dev publication (`publish_to: none`). No license is present, so reuse and redistribution terms remain for the project owner to decide.

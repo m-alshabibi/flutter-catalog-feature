@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2580" viewBox="0 0 1600 2580">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0 0L9 3L0 6Z" fill="#a1abad"/>
+    </marker>
+    <marker id="returnArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0 0L9 3L0 6Z" fill="#42c9a5"/>
+    </marker>
+    <style>
+      .title{font:700 40px Arial;fill:#f1f5f9}
+      .subtitle{font:15px Arial;fill:#94a3a8;letter-spacing:2px}
+      .participant{fill:#0b1b31;stroke:#2563a8;stroke-width:2}
+      .participantText{font:17px Arial;fill:#e2e8f0}
+      .life{stroke:#526063;stroke-width:2;stroke-dasharray:6 6}
+      .call{stroke:#a1abad;stroke-width:2;marker-end:url(#arrow)}
+      .result{stroke:#42c9a5;stroke-width:2;stroke-dasharray:8 6;marker-end:url(#returnArrow)}
+      .label{font:16px Arial;fill:#e2e8f0}
+      .note{font:14px Arial;fill:#aab4b5}
+      .section{font:700 18px Arial;fill:#65dfc4}
+    </style>
+  </defs>
+
+  <rect width="1600" height="2580" fill="#111617"/>
+  <text x="80" y="65" class="title">Catalog Loading Sequence</text>
+  <text x="82" y="98" class="subtitle">LOCAL-FIRST GROUPS AND PER-GROUP ITEMS · NO PAGINATION</text>
+
+  <g>
+    <rect x="15" y="130" width="150" height="58" rx="8" class="participant"/>
+    <rect x="235" y="130" width="170" height="58" rx="8" class="participant"/>
+    <rect x="455" y="130" width="170" height="58" rx="8" class="participant"/>
+    <rect x="675" y="130" width="170" height="58" rx="8" class="participant"/>
+    <rect x="895" y="130" width="170" height="58" rx="8" class="participant"/>
+    <rect x="1115" y="130" width="170" height="58" rx="8" class="participant"/>
+    <rect x="1335" y="130" width="250" height="58" rx="8" class="participant"/>
+    <text x="90" y="166" text-anchor="middle" class="participantText">Host / User</text>
+    <text x="320" y="166" text-anchor="middle" class="participantText">Catalog UI</text>
+    <text x="540" y="166" text-anchor="middle" class="participantText">CatalogCubit</text>
+    <text x="760" y="166" text-anchor="middle" class="participantText">Use Cases</text>
+    <text x="980" y="166" text-anchor="middle" class="participantText">Repositories</text>
+    <text x="1200" y="166" text-anchor="middle" class="participantText">Local Data Source</text>
+    <text x="1460" y="166" text-anchor="middle" class="participantText">Remote Data Source / API</text>
+  </g>
+
+  <g class="life">
+    <path d="M90 188V2520"/>
+    <path d="M320 188V2520"/>
+    <path d="M540 188V2520"/>
+    <path d="M760 188V2520"/>
+    <path d="M980 188V2520"/>
+    <path d="M1200 188V2520"/>
+    <path d="M1460 188V2520"/>
+  </g>
+
+  <text x="80" y="230" class="section">1. Load and refresh groups</text>
+  <g>
+    <path d="M90 270H320" class="call"/>
+    <text x="205" y="258" text-anchor="middle" class="label">Open catalog</text>
+    <path d="M320 320H540" class="call"/>
+    <text x="430" y="308" text-anchor="middle" class="label">loadCatalog()</text>
+    <path d="M540 370H760" class="call"/>
+    <text x="650" y="358" text-anchor="middle" class="label">GetGroupsUseCase</text>
+    <path d="M760 420H980" class="call"/>
+    <text x="870" y="408" text-anchor="middle" class="label">getGroups()</text>
+    <path d="M980 470H1200" class="call"/>
+    <text x="1090" y="458" text-anchor="middle" class="label">Read cached groups</text>
+    <path d="M1200 520H980" class="result"/>
+    <text x="1090" y="508" text-anchor="middle" class="label">Cached groups</text>
+    <path d="M980 570H760" class="result"/>
+    <text x="870" y="558" text-anchor="middle" class="label">Local result</text>
+    <path d="M760 620H540" class="result"/>
+    <text x="650" y="608" text-anchor="middle" class="label">Groups</text>
+    <path d="M540 670H320" class="result"/>
+    <text x="430" y="658" text-anchor="middle" class="label">Emit cached group state</text>
+
+    <path d="M540 730H760" class="call"/>
+    <text x="650" y="718" text-anchor="middle" class="label">RefreshGroupsUseCase</text>
+    <path d="M760 780H980" class="call"/>
+    <text x="870" y="768" text-anchor="middle" class="label">refreshGroups()</text>
+    <path d="M980 830H1460" class="call"/>
+    <text x="1220" y="818" text-anchor="middle" class="label">GET /groups</text>
+    <path d="M1460 880H980" class="result"/>
+    <text x="1220" y="868" text-anchor="middle" class="label">Remote groups</text>
+    <path d="M980 930H1200" class="call"/>
+    <text x="1090" y="918" text-anchor="middle" class="label">Sync groups</text>
+    <path d="M1200 980H980" class="result"/>
+    <text x="1090" y="968" text-anchor="middle" class="label">Sync complete</text>
+    <path d="M540 1030H760" class="call"/>
+    <text x="650" y="1018" text-anchor="middle" class="label">Read updated groups</text>
+    <path d="M760 1080H980" class="call"/>
+    <text x="870" y="1068" text-anchor="middle" class="label">getGroups()</text>
+    <path d="M980 1130H1200" class="call"/>
+    <text x="1090" y="1118" text-anchor="middle" class="label">Read updated cache</text>
+    <path d="M1200 1180H980" class="result"/>
+    <text x="1090" y="1168" text-anchor="middle" class="label">Updated groups</text>
+    <path d="M980 1230H760" class="result"/>
+    <path d="M760 1280H540" class="result"/>
+    <path d="M540 1330H320" class="result"/>
+    <text x="430" y="1318" text-anchor="middle" class="label">Emit refreshed group state</text>
+  </g>
+
+  <text x="80" y="1390" class="section">2. Load items for one selected group</text>
+  <g>
+    <path d="M90 1430H320" class="call"/>
+    <text x="205" y="1418" text-anchor="middle" class="label">Select group</text>
+    <path d="M320 1480H540" class="call"/>
+    <text x="430" y="1468" text-anchor="middle" class="label">loadGroupItems(groupId)</text>
+    <path d="M540 1530H760" class="call"/>
+    <text x="650" y="1518" text-anchor="middle" class="label">GetCatalogItemsUseCase</text>
+    <path d="M760 1580H980" class="call"/>
+    <text x="870" y="1568" text-anchor="middle" class="label">getCatalogItems(groupId)</text>
+    <path d="M980 1630H1200" class="call"/>
+    <text x="1090" y="1618" text-anchor="middle" class="label">Read cached items</text>
+    <path d="M1200 1680H980" class="result"/>
+    <text x="1090" y="1668" text-anchor="middle" class="label">Cached items</text>
+    <path d="M980 1730H760" class="result"/>
+    <path d="M760 1780H540" class="result"/>
+    <path d="M540 1830H320" class="result"/>
+    <text x="430" y="1818" text-anchor="middle" class="label">Emit local item state</text>
+
+    <path d="M540 1880H760" class="call"/>
+    <text x="650" y="1868" text-anchor="middle" class="label">RefreshCatalogItemsByGroupUseCase</text>
+    <path d="M760 1930H980" class="call"/>
+    <text x="870" y="1918" text-anchor="middle" class="label">refreshCatalogItemsByGroup(groupId)</text>
+    <path d="M980 1980H1460" class="call"/>
+    <text x="1220" y="1968" text-anchor="middle" class="label">GET /catalog-items?groupId=...</text>
+    <path d="M1460 2030H980" class="result"/>
+    <text x="1220" y="2018" text-anchor="middle" class="label">Remote items</text>
+    <path d="M980 2080H1200" class="call"/>
+    <text x="1090" y="2068" text-anchor="middle" class="label">Sync group items</text>
+    <path d="M1200 2130H980" class="result"/>
+    <text x="1090" y="2118" text-anchor="middle" class="label">Sync complete</text>
+    <path d="M540 2180H760" class="call"/>
+    <text x="650" y="2168" text-anchor="middle" class="label">Read refreshed group items</text>
+    <path d="M760 2230H980" class="call"/>
+    <text x="870" y="2218" text-anchor="middle" class="label">getCatalogItems(groupId)</text>
+    <path d="M980 2280H1200" class="call"/>
+    <text x="1090" y="2268" text-anchor="middle" class="label">Read updated cache</text>
+    <path d="M1200 2330H980" class="result"/>
+    <path d="M980 2380H760" class="result"/>
+    <path d="M760 2430H540" class="result"/>
+    <path d="M540 2480H320" class="result"/>
+    <text x="430" y="2468" text-anchor="middle" class="label">Emit refreshed item state</text>
+  </g>
+</svg>

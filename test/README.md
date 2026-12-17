@@ -11,7 +11,7 @@ flutter pub get
 flutter test
 ```
 
-The tests use `flutter_test` from the Flutter SDK. No mocking package is required; repository and data-source doubles are provided in `test/support/`.
+The tests use `flutter_test`, `mocktail`, and controlled repository/data-source doubles in `test/support/`. Widget tests do not require a live API.
 
 ## Coverage map
 
@@ -46,4 +46,4 @@ The tests use `flutter_test` from the Flutter SDK. No mocking package is require
 - Drift local-data-source tests use an in-memory native SQLite database. They are intended to run with `flutter test` on a desktop development/CI host, not in a browser test environment.
 - Tests for `app_database.g.dart` are exercised through the generated database API and the local data-source integration tests; generated code is not tested line-by-line.
 - `main.dart` and `app.dart` are bootstrap files for the demo application rather than feature behavior. The app-level launch and platform-specific Drift web assets should be verified with the `example` application separately.
-- The package source archive used to prepare these tests did not include `pubspec.yaml`, so dependency-resolution and analyzer/test execution could not be performed while creating this folder. Run `flutter analyze` and `flutter test` in the complete package before publishing.
+- Root package and example formatting, analysis, and tests are run by the GitHub Actions workflow.

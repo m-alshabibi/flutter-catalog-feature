@@ -6,6 +6,7 @@
 |---|---|
 | [Architecture](architecture.md) | Module structure, layers, domain model, and dependency direction |
 | [Data layer](data-layer.md) | Drift persistence, Dio communication, repositories, and synchronization |
+| [API interface](API_INTERFACE.md) | Endpoints and payloads expected by the implemented remote data sources |
 | [State management](state-management.md) | Cubits, states, provider scope, and widget subscriptions |
 | [Application flows](application-flows.md) | Startup, browsing, details, favorites, and navigation ownership |
 | [Integration guide](integration-guide.md) | Package setup and host application integration |

@@ -61,6 +61,7 @@ Run these commands from the package root:
 
 ```bash
 flutter pub get
+dart format --output=none --set-exit-if-changed .
 flutter analyze
 flutter test
 ```
@@ -70,6 +71,7 @@ Run the example's checks from its directory:
 ```bash
 cd example
 flutter pub get
+dart format --output=none --set-exit-if-changed .
 flutter analyze
 flutter test
 ```
@@ -93,15 +95,9 @@ Run code generation only when generated source needs to be refreshed; it is not 
 
 A pending timer at the end of a widget test is a lifecycle failure, not a reason to increase arbitrary pump delays. Trace which dependency or controller created it, then give that object an explicit cancellation/disposal path or replace it with a deterministic fake for the test.
 
-## 5. Current validation note
+## 5. Continuous integration
 
-During the recent example-app widget-test work, the test runner reported:
-
-```text
-A Timer is still pending even after the widget tree was disposed.
-```
-
-This issue was not established as resolved in the project discussion. Treat the example widget test as an outstanding validation item until the timer's owner is identified and the test passes reliably. Do not document the example test suite as passing before rerunning it.
+The GitHub Actions workflow runs formatting, analysis, and tests for both the package and `example/` on pushes and pull requests targeting `main`. The widget tests use controlled repositories and do not require a live API.
 
 ## 6. Pre-release verification
 

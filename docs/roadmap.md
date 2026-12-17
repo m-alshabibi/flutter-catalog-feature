@@ -41,7 +41,6 @@ This should be driven by payload size, performance measurements, or different ba
 
 ### Testing
 
-- Resolve the pending-timer issue observed in the example widget test.
 - Expand widget tests around the public pages and shared state views.
 - Add repository tests for offline/remote coordination and favorite synchronization metadata.
 - Add host-level integration tests once the API contract and test environment are stable.
@@ -56,7 +55,7 @@ This should be driven by payload size, performance measurements, or different ba
 
 - Stabilize and document the FastAPI mock API contract.
 - Decide on versioning and release distribution only if external consumption is required.
-- Add CI checks for formatting, analysis, tests, and example validation when the repository workflow is ready.
+- Keep the package and example CI checks aligned with their supported Flutter/Dart SDK constraints.
 
 ## Known boundaries
 
@@ -65,7 +64,6 @@ This should be driven by payload size, performance measurements, or different ba
 - No production backend or hosting setup is delivered by this feature.
 - A complete background synchronization service is not claimed by the current design description.
 - A generic pagination framework is intentionally deferred.
-- The example widget test has had a pending-timer failure that must be resolved before claiming the example test suite is clean.
 
 ## Roadmap maintenance
 
