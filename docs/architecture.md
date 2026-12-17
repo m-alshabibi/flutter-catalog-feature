@@ -1,187 +1,81 @@
 # Architecture
 
-## 1. Architectural goal
+## Overview
 
-Flutter Catalog Feature is a reusable feature module that can be embedded in a Flutter host application. It is structured as a Flutter package so that the feature can be developed and integrated independently, while the example application demonstrates how a host app consumes it.
+Flutter Catalog Feature is a reusable package embedded in a host Flutter application. It separates catalog rules, presentation state, data access, and external infrastructure.
 
-The module follows Clean Architecture. The purpose is to keep business rules independent from UI and infrastructure, make data sources replaceable, and give the host application a clear integration boundary.
+![Clean Architecture dependency map](diagrams/clean-architecture.svg)
 
+The diagram shows compile-time dependencies and feature-level GetIt composition. Presentation and data depend toward domain abstractions; infrastructure details are registered through dependency injection.
 
+## Layers
 
-## 2. High-level structure
+| Layer | Responsibility | Main components |
+|---|---|---|
+| Presentation | Render catalog UI and translate interactions into controller operations | Pages, widgets, components, Cubits |
+| Domain | Express catalog rules and repository contracts | Entities, use cases, repository interfaces |
+| Data | Implement domain contracts and coordinate persistence/network access | Models, mappers, repositories, local and remote data sources |
+| Infrastructure | Provide external technologies | Drift/SQLite, Dio, GetIt, connectivity_plus |
 
-```text
-Catalog Feature
-│
-├── Presentation
-│   ├── Pages
-│   ├── Widgets
-│   └── Controllers (Cubits + States)
-│
-├── Domain
-│   ├── Entities
-│   ├── Repository contracts
-│   └── Use cases
-│
-├── Data
-│   ├── Local data sources (Drift)
-│   ├── Remote data sources (Dio)
-│   ├── Models
-│   └── Repository implementations
-│
-└── Dependency injection
-```
-### Dependency direction
+The host application owns authentication, app-level navigation, API environment configuration, and host-specific destinations.
 
-![Clean Architecture](diagrams/clean-architecture.svg)
+## Domain model
 
-
-The domain layer must not import presentation, Drift, Dio, or GetIt implementation details. Data-layer implementations depend on domain contracts. Presentation depends on domain abstractions and use cases rather than directly querying database tables or making HTTP requests.
-
-## 3. Layer responsibilities
-
-### Presentation
-
-Presentation is responsible for rendering the catalog experience and translating user interactions into use-case calls.
-
-Its main areas are:
-
-- **Pages:** page-level compositions such as the catalog, group catalog, item details, and favorites pages.
-- **Widgets:** reusable UI pieces such as group and item lists/grids, item cards, favorite controls, and shared loading/empty/error views.
-- **Controllers:** Cubits and their state classes. Each controller owns the state transitions for a page-sized or feature-sized concern.
-
-Presentation does not own authentication, persistent storage, HTTP configuration, or the host application's navigation policy.
-
-### Domain
-
-Domain contains the business concepts and operations of the feature:
-
-- `GroupEntity`
-- `CatalogItemEntity`
-- `FavoriteEntity`
-- Repository interfaces
-- Use cases
-- Shared result and failure contracts
-
-Domain types should remain usable without a Flutter widget tree or a concrete database/network implementation.
-
-### Data
-
-Data implements domain repository contracts. It coordinates local and remote data sources, maps persistence/transport models to domain entities, and translates infrastructure errors into the feature's failure model.
-
-The local database is implemented with Drift. Remote requests use Dio. Connectivity is abstracted through `NetworkInfo` backed by `connectivity_plus`.
-
-### Dependency injection
-
-Feature dependencies are registered under `features/catalog/di/`. The host application passes its `GetIt` instance and the API `baseUrl` to the feature's initialization function. This keeps dependency setup explicit and allows the host to choose the API environment.
-
-## 4. Domain model
-
-### GroupEntity
-
-A group represents a category or section in the catalog. The agreed fields are:
-
-| Field | Meaning |
+| Entity | Responsibility |
 |---|---|
-| `id` | Stable group identifier. |
-| `name` | Display name. |
-| `description` | Optional explanatory text. |
-| `imageUrl` | Optional group image. |
-| `sortOrder` | Display ordering; defaults to `0`. |
-| `isActive` | Whether the group is active; defaults to `true`. |
-| `createdAt` | Creation timestamp. |
-| `updatedAt` | Last update timestamp. |
+| `GroupEntity` | Represents a catalog group |
+| `CatalogItemEntity` | Represents an item belonging to exactly one group through `groupId` |
+| `FavoriteEntity` | Associates a `userId` with a `catalogItemId` |
 
-### CatalogItemEntity
+Favorite status is not stored on `CatalogItemEntity` because it is user-specific.
 
-A catalog item belongs to exactly one group through `groupId` (one-to-many relationship from group to items).
+## Presentation
 
-| Field | Meaning |
-|---|---|
-| `id` | Stable item identifier. |
-| `groupId` | Identifier of the owning group. |
-| `name` | Item name. |
-| `shortDescription` | Optional concise text for list/card presentation. |
-| `longDescription` | Optional detailed text for the details view. |
-| `imageUrl` | Optional primary image. |
-| `gallery` | Additional image references; defaults to an empty list. |
-| `sortOrder` | Display ordering; defaults to `0`. |
-| `isActive` | Whether the item is active; defaults to `true`. |
-| `isFeatured` | Whether the item is highlighted; defaults to `false`. |
-| `metadata` | Optional additional structured data. |
-| `createdAt` | Creation timestamp. |
-| `updatedAt` | Last update timestamp. |
+The feature exposes:
 
-### FavoriteEntity
+- `CatalogPage` for catalog groups.
+- `GroupCatalogPage` for one group's items.
+- `CatalogItemDetailsPage` for one selected item.
+- `FavoritesPage` for the current user's favorites.
+- `CatalogFeature` to provide shared `CatalogCubit` and `FavoritesCubit` providers.
 
-A favorite represents a relationship between a user and a catalog item. Its agreed fields are `id`, `userId`, and `catalogItemId`. Favorite status is not embedded in `CatalogItemEntity`, because it varies by user.
+`CatalogItemDetailsCubit` is item scoped and created through a parameterized GetIt factory.
 
-### BaseEntity
+Navigation remains a host responsibility. The feature exposes callbacks for host-owned navigation decisions.
 
-The shared base entity was agreed to provide `id`, `createdAt`, and `updatedAt`. The established behavior is:
+## Domain
 
-- Empty identifiers are rejected with `ArgumentError`.
-- Equality is based on the runtime type and `id`.
-- `createdAt` and `updatedAt` are late-initialized fields in the current design.
+Domain code contains entities, use cases, repository contracts, and shared `Result<T>`/failure types. It does not import Flutter widgets, Drift, Dio, GetIt, or infrastructure exceptions.
 
-Any change to these rules should be reflected in entity tests and this document.
+Repository contracts cover groups, catalog items, and favorites. Composite use cases resolve favorite relationships into catalog item records.
 
-## 5. Relationship model
+## Data
 
-```text
-GroupEntity 1 ───────── * CatalogItemEntity
+The data layer implements repository contracts and coordinates Drift local sources, Dio remote sources, model/entity mapping, exception-to-failure translation, and favorite synchronization metadata.
 
-User 1 ───────── * FavoriteEntity * ───────── 1 CatalogItemEntity
-```
+See [Data layer](data-layer.md) for storage and synchronization details.
 
-The user/account model belongs to the host application. The feature receives a `userId`; it does not own the user's identity or credentials.
+## Dependency injection
 
-## 6. Presentation composition
-
-The feature exposes pages and reusable views rather than forcing a complete app shell on the host. The host decides how and when to navigate between:
-
-- Catalog page
-- Group catalog page
-- Catalog item details page
-- Favorites page
-
-Callbacks are used for host-specific actions, including opening an item in a host-owned destination. The feature does not assume a particular route naming scheme or navigation package.
-
-## 7. Provider and lifecycle boundary
-
-`CatalogFeature` provides the shared `CatalogCubit` and user-scoped `FavoritesCubit` to its child widget tree. It should wrap the host's `MaterialApp` so that routes created by the host navigator remain below the providers in the widget tree.
-
-The item details controller is item-specific and is created with the selected `itemId` through GetIt's parameterized factory registration. Its lifecycle is scoped to the details page/controller owner.
-
-## 8. Dependency registration
-
-The agreed initialization entry point is:
+`initCatalogDependencies` registers feature dependencies in the host-provided GetIt container:
 
 ```dart
-initCatalogDependencies({
-  required GetIt getIt,
-  required String baseUrl,
-});
+initCatalogDependencies(
+  getIt: getIt,
+  baseUrl: apiBaseUrl,
+);
 ```
 
-The feature registers its concrete data dependencies, repositories, use cases, and controllers. Core dependencies that may be shared with the host are registered only when absent, so the host can supply an existing instance where appropriate.
-
-The current controller registration strategy is:
-
-| Controller | Registration lifetime |
+| Registration | Lifetime |
 |---|---|
+| Core services and data sources | Lazy singleton |
+| Repositories and use cases | Lazy singleton |
 | `CatalogCubit` | Factory |
-| `FavoritesCubit` | Parameterized factory using `userId` |
-| `CatalogItemDetailsCubit` | Parameterized factory using `itemId` |
+| `FavoritesCubit` | Parameterized factory with `userId` |
+| `CatalogItemDetailsCubit` | Parameterized factory with `itemId` |
 
-## 9. Design boundaries
+Place `CatalogFeature` above `MaterialApp` so host-created routes remain below the shared Catalog and Favorites providers.
 
-The following are intentionally outside this feature:
+## Boundaries
 
-- Authentication and session management.
-- Admin tools and content authoring.
-- Host application navigation policy.
-- Host-specific design system and branding.
-- A production backend deployment and operational environment.
-
-These boundaries keep the module focused and reusable.
+The feature does not implement authentication, app-level routing, catalog administration, or a production backend. It implements local-first reads and pending-favorite bookkeeping, but not a lifecycle-independent background synchronization service.
