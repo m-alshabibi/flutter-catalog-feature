@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_catalog_feature/core/result/result.dart';
-import 'package:flutter_catalog_feature/features/catalog/domain/entities/catalog_item_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/favorite_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/group_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/repositories/catalog_item_repository.dart';
@@ -58,8 +57,9 @@ void main() {
         getGroupsUseCase: GetGroupsUseCase(groups),
         refreshGroupsUseCase: RefreshGroupsUseCase(groups),
         getCatalogItemsUseCase: GetCatalogItemsUseCase(catalogItems),
-        refreshCatalogItemsByGroupUseCase:
-            RefreshCatalogItemsByGroupUseCase(catalogItems),
+        refreshCatalogItemsByGroupUseCase: RefreshCatalogItemsByGroupUseCase(
+          catalogItems,
+        ),
       ),
     );
     getIt.registerFactoryParam<FavoritesCubit, String, void>(

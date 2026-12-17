@@ -2,12 +2,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_catalog_feature/core/result/result.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/get_catalog_item_by_id_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/presentation/controllers/catalog_item_details/catalog_item_details_cubit.dart';
+
 import '../../../../support/fake_repositories.dart';
 import '../../../../support/fixtures.dart';
 
 void main() {
   test('loads the requested catalog item', () async {
-    final repository = FakeCatalogItemRepository()..itemResult = Success(makeItem());
+    final repository = FakeCatalogItemRepository()
+      ..itemResult = Success(makeItem());
     final cubit = CatalogItemDetailsCubit(
       getCatalogItemByIdUseCase: GetCatalogItemByIdUseCase(repository),
       itemId: 'item-1',

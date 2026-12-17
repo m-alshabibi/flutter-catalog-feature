@@ -22,7 +22,8 @@ class FakeGroupLocalDataSource implements GroupLocalDataSource {
   }
 
   @override
-  Future<Set<String>> getStoredGroupIds(Set<String> ids) async => storedIds.intersection(ids);
+  Future<Set<String>> getStoredGroupIds(Set<String> ids) async =>
+      storedIds.intersection(ids);
 
   @override
   Future<void> syncGroups(List<GroupModel> groups) async {
@@ -50,7 +51,8 @@ class FakeCatalogItemLocalDataSource implements CatalogItemLocalDataSource {
   String? lastSyncGroupId;
   AppException? error;
 
-  List<CatalogItemModel> get _all => grouped.values.expand((items) => items).toList();
+  List<CatalogItemModel> get _all =>
+      grouped.values.expand((items) => items).toList();
 
   @override
   Future<Map<String, List<CatalogItemModel>>> getAllCatalogItems() async {
@@ -91,11 +93,18 @@ class FakeCatalogItemLocalDataSource implements CatalogItemLocalDataSource {
   }
 
   @override
-  Future<void> syncCatalogItems(List<CatalogItemModel> items, {String? groupId}) async {
+  Future<void> syncCatalogItems(
+    List<CatalogItemModel> items, {
+    String? groupId,
+  }) async {
     if (error != null) throw error!;
     lastSynced = items;
     lastSyncGroupId = groupId;
-    if (groupId == null) grouped.clear(); else grouped.remove(groupId);
+    if (groupId == null) {
+      grouped.clear();
+    } else {
+      grouped.remove(groupId);
+    }
     for (final item in items) {
       grouped.putIfAbsent(item.groupId, () => []).add(item);
     }
@@ -151,11 +160,17 @@ class FakeFavoriteLocalDataSource implements FavoriteLocalDataSource {
   Future<void> saveFavorite(FavoriteModel favorite) async {
     if (error != null) throw error!;
     saved = favorite;
-    favorites = [...favorites.where((f) => f.catalogItemId != favorite.catalogItemId), favorite];
+    favorites = [
+      ...favorites.where((f) => f.catalogItemId != favorite.catalogItemId),
+      favorite,
+    ];
   }
 
   @override
-  Future<void> syncFavorites({required String userId, required List<FavoriteModel> favorites}) async {
+  Future<void> syncFavorites({
+    required String userId,
+    required List<FavoriteModel> favorites,
+  }) async {
     if (error != null) throw error!;
     syncUserId = userId;
     synced = favorites;
@@ -167,19 +182,31 @@ class FakeFavoriteLocalDataSource implements FavoriteLocalDataSource {
     if (error != null) throw error!;
     lastRemovedUserId = userId;
     lastRemovedItemId = catalogItemId;
-    favorites.removeWhere((f) => f.userId == userId && f.catalogItemId == catalogItemId);
+    favorites.removeWhere(
+      (f) => f.userId == userId && f.catalogItemId == catalogItemId,
+    );
   }
 
   @override
-  Future<List<PendingFavoriteOperation>> getPendingFavorites(String userId) async {
+  Future<List<PendingFavoriteOperation>> getPendingFavorites(
+    String userId,
+  ) async {
     if (error != null) throw error!;
     return pending.where((op) => op.favorite.userId == userId).toList();
   }
 
   @override
-  Future<void> markFavoriteAsSynced({required String userId, required String catalogItemId, required bool wasDeleted}) async {
+  Future<void> markFavoriteAsSynced({
+    required String userId,
+    required String catalogItemId,
+    required bool wasDeleted,
+  }) async {
     if (error != null) throw error!;
-    pending.removeWhere((op) => op.favorite.userId == userId && op.favorite.catalogItemId == catalogItemId);
+    pending.removeWhere(
+      (op) =>
+          op.favorite.userId == userId &&
+          op.favorite.catalogItemId == catalogItemId,
+    );
   }
 }
 

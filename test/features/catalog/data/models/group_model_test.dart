@@ -4,9 +4,13 @@ import 'package:flutter_catalog_feature/features/catalog/data/models/group_model
 void main() {
   test('round-trips a group through JSON', () {
     final source = GroupModel(
-      id: 'g1', name: 'Services', description: 'All services',
-      imageUrl: 'https://example.com/g.png', sortOrder: 3,
-      createdAt: DateTime.utc(2025), updatedAt: DateTime.utc(2025, 2),
+      id: 'g1',
+      name: 'Services',
+      description: 'All services',
+      imageUrl: 'https://example.com/g.png',
+      sortOrder: 3,
+      createdAt: DateTime.utc(2025),
+      updatedAt: DateTime.utc(2025, 2),
     );
     final parsed = GroupModel.fromJson(source.toJson());
     expect(parsed.id, source.id);

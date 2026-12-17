@@ -19,7 +19,11 @@ void main() {
     test('uses supplied timestamps', () {
       final created = DateTime.utc(2025);
       final updated = DateTime.utc(2025, 2);
-      final entity = TestEntity(id: 'id', createdAt: created, updatedAt: updated);
+      final entity = TestEntity(
+        id: 'id',
+        createdAt: created,
+        updatedAt: updated,
+      );
       expect(entity.createdAt, created);
       expect(entity.updatedAt, updated);
     });

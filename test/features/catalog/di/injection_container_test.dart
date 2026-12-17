@@ -15,24 +15,33 @@ import 'package:flutter_catalog_feature/features/catalog/presentation/controller
 import 'package:flutter_catalog_feature/features/catalog/di/injection_container.dart';
 
 void main() {
-  test('registers feature repositories, database and presentation factories', () async {
-    final locator = GetIt.asNewInstance();
-    initCatalogDependencies(getIt: locator, baseUrl: 'https://api.example.test');
+  test(
+    'registers feature repositories, database and presentation factories',
+    () async {
+      final locator = GetIt.asNewInstance();
+      initCatalogDependencies(
+        getIt: locator,
+        baseUrl: 'https://api.example.test',
+      );
 
-    expect(locator.isRegistered<AppDatabase>(), isTrue);
-    expect(locator.isRegistered<GroupRepository>(), isTrue);
-    expect(locator.isRegistered<CatalogItemRepository>(), isTrue);
-    expect(locator.isRegistered<FavoriteRepository>(), isTrue);
-    expect(locator.isRegistered<CatalogCubit>(), isTrue);
-    expect(locator.isRegistered<FavoritesCubit>(), isTrue);
-    expect(locator.isRegistered<CatalogItemDetailsCubit>(), isTrue);
+      expect(locator.isRegistered<AppDatabase>(), isTrue);
+      expect(locator.isRegistered<GroupRepository>(), isTrue);
+      expect(locator.isRegistered<CatalogItemRepository>(), isTrue);
+      expect(locator.isRegistered<FavoriteRepository>(), isTrue);
+      expect(locator.isRegistered<CatalogCubit>(), isTrue);
+      expect(locator.isRegistered<FavoritesCubit>(), isTrue);
+      expect(locator.isRegistered<CatalogItemDetailsCubit>(), isTrue);
 
-    expect(locator.isRegistered<GetAllCatalogItemsUseCase>(), isFalse);
-    expect(locator.isRegistered<GetCatalogItemsWithFavoriteStatusUseCase>(), isFalse);
-    expect(locator.isRegistered<GetFavoritesUseCase>(), isFalse);
-    expect(locator.isRegistered<GetGroupsWithCatalogUseCase>(), isFalse);
-    expect(locator.isRegistered<RefreshCatalogItemsUseCase>(), isFalse);
+      expect(locator.isRegistered<GetAllCatalogItemsUseCase>(), isFalse);
+      expect(
+        locator.isRegistered<GetCatalogItemsWithFavoriteStatusUseCase>(),
+        isFalse,
+      );
+      expect(locator.isRegistered<GetFavoritesUseCase>(), isFalse);
+      expect(locator.isRegistered<GetGroupsWithCatalogUseCase>(), isFalse);
+      expect(locator.isRegistered<RefreshCatalogItemsUseCase>(), isFalse);
 
-    await locator.reset();
-  });
+      await locator.reset();
+    },
+  );
 }

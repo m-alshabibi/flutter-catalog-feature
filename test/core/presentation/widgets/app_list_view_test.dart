@@ -5,15 +5,17 @@ import 'package:flutter_catalog_feature/core/presentation/widgets/app_list_view.
 void main() {
   testWidgets('renders list items and forwards tap callbacks', (tester) async {
     final tapped = <String>[];
-    await tester.pumpWidget(MaterialApp(
-      home: Scaffold(
-        body: AppListView<String>(
-          items: const ['one', 'two'],
-          itemBuilder: (_, value) => Text(value),
-          onItemTap: tapped.add,
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: AppListView<String>(
+            items: const ['one', 'two'],
+            itemBuilder: (_, value) => Text(value),
+            onItemTap: tapped.add,
+          ),
         ),
       ),
-    ));
+    );
 
     expect(find.text('one'), findsOneWidget);
     expect(find.text('two'), findsOneWidget);
@@ -22,9 +24,13 @@ void main() {
   });
 
   testWidgets('supports an empty collection', (tester) async {
-    await tester.pumpWidget(const MaterialApp(
-      home: Scaffold(body: AppListView<int>(items: [], itemBuilder: _emptyBuilder)),
-    ));
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: AppListView<int>(items: [], itemBuilder: _emptyBuilder),
+        ),
+      ),
+    );
     expect(find.byType(ListView), findsOneWidget);
     expect(find.byType(ListTile), findsNothing);
   });

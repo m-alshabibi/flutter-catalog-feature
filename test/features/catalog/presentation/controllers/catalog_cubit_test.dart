@@ -5,6 +5,7 @@ import 'package:flutter_catalog_feature/features/catalog/domain/usecases/get_gro
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh_catalog_items_by_group_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh_groups_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/presentation/controllers/catalog/catalog_cubit.dart';
+
 import '../../../../support/fake_repositories.dart';
 import '../../../../support/fixtures.dart';
 
@@ -20,7 +21,9 @@ void main() {
       getGroupsUseCase: GetGroupsUseCase(groups),
       refreshGroupsUseCase: RefreshGroupsUseCase(groups),
       getCatalogItemsUseCase: GetCatalogItemsUseCase(items),
-      refreshCatalogItemsByGroupUseCase: RefreshCatalogItemsByGroupUseCase(items),
+      refreshCatalogItemsByGroupUseCase: RefreshCatalogItemsByGroupUseCase(
+        items,
+      ),
     );
   });
 

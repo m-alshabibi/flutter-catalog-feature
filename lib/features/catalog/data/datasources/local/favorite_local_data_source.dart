@@ -144,17 +144,19 @@ class FavoriteLocalDataSourceImpl implements FavoriteLocalDataSource {
                 ),
               );
         } else {
-          await _database.into(_database.favoritesTable).insert(
-            FavoritesTableCompanion.insert(
-              id: favorite.id,
-              userId: userId,
-              catalogItemId: favorite.catalogItemId,
-              createdAt: favorite.createdAt,
-              updatedAt: favorite.updatedAt,
-              isSynced: const Value(true),
-              isDeleted: const Value(false),
-            ),
-          );
+          await _database
+              .into(_database.favoritesTable)
+              .insert(
+                FavoritesTableCompanion.insert(
+                  id: favorite.id,
+                  userId: userId,
+                  catalogItemId: favorite.catalogItemId,
+                  createdAt: favorite.createdAt,
+                  updatedAt: favorite.updatedAt,
+                  isSynced: const Value(true),
+                  isDeleted: const Value(false),
+                ),
+              );
         }
       }
 

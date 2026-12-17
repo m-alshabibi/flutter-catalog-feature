@@ -39,35 +39,32 @@ void main() {
     await getIt.reset();
   });
 
-  testWidgets(
-    'renders cached groups and delegates group selection',
-    (tester) async {
-      final group = GroupEntity(id: 'group-1', name: 'Books');
-      groups.groupsResult = Success([group]);
-      GroupEntity? selectedGroup;
+  testWidgets('renders cached groups and delegates group selection', (
+    tester,
+  ) async {
+    final group = GroupEntity(id: 'group-1', name: 'Books');
+    groups.groupsResult = Success([group]);
+    GroupEntity? selectedGroup;
 
-      await tester.pumpWidget(
-        CatalogFeature(
-          getIt: getIt,
-          userId: 'user-42',
-          child: MaterialApp(
-            home: CatalogPage(
-              onGroupTap: (group) => selectedGroup = group,
-            ),
-          ),
+    await tester.pumpWidget(
+      CatalogFeature(
+        getIt: getIt,
+        userId: 'user-42',
+        child: MaterialApp(
+          home: CatalogPage(onGroupTap: (group) => selectedGroup = group),
         ),
-      );
-      await tester.pumpAndSettle();
+      ),
+    );
+    await tester.pumpAndSettle();
 
-      expect(find.text('Catalog'), findsOneWidget);
-      expect(find.text('Books'), findsOneWidget);
-      expect(favorites.lastUserId, 'user-42');
+    expect(find.text('Catalog'), findsOneWidget);
+    expect(find.text('Books'), findsOneWidget);
+    expect(favorites.lastUserId, 'user-42');
 
-      await tester.tap(find.text('Books'));
-      await tester.pump();
+    await tester.tap(find.text('Books'));
+    await tester.pump();
 
-      expect(selectedGroup, group);
-      await tester.pumpWidget(const SizedBox.shrink());
-    },
-  );
+    expect(selectedGroup, group);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
 }

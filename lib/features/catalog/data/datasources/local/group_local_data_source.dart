@@ -38,9 +38,9 @@ class GroupLocalDataSourceImpl implements GroupLocalDataSource {
   Future<Set<String>> getStoredGroupIds(Set<String> ids) async {
     if (ids.isEmpty) return <String>{};
 
-    final rows = await (_database.select(_database.groupsTable)
-          ..where((table) => table.id.isIn(ids)))
-        .get();
+    final rows = await (_database.select(
+      _database.groupsTable,
+    )..where((table) => table.id.isIn(ids))).get();
 
     return rows.map((row) => row.id).toSet();
   }
@@ -57,15 +57,13 @@ class GroupLocalDataSourceImpl implements GroupLocalDataSource {
       final receivedIds = groups.map((group) => group.id).toSet();
 
       if (receivedIds.isEmpty) {
-        await _database.update(_database.groupsTable).write(
-          const GroupsTableCompanion(isActive: Value(false)),
-        );
+        await _database
+            .update(_database.groupsTable)
+            .write(const GroupsTableCompanion(isActive: Value(false)));
       } else {
         await (_database.update(_database.groupsTable)
               ..where((table) => table.id.isNotIn(receivedIds)))
-            .write(
-          const GroupsTableCompanion(isActive: Value(false)),
-        );
+            .write(const GroupsTableCompanion(isActive: Value(false)));
       }
     });
   }

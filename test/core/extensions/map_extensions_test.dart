@@ -4,9 +4,14 @@ import 'package:flutter_catalog_feature/core/extensions/map_extensions.dart';
 void main() {
   group('SafeJsonExtension', () {
     final json = <String, dynamic>{
-      'string': 'value', 'integer': 4.8, 'double': 3, 'boolean': true,
-      'date': '2025-01-01T00:00:00.000Z', 'list': ['a', 'b'],
-      'map': {'key': 'value'}, 'null': null,
+      'string': 'value',
+      'integer': 4.8,
+      'double': 3,
+      'boolean': true,
+      'date': '2025-01-01T00:00:00.000Z',
+      'list': ['a', 'b'],
+      'map': {'key': 'value'},
+      'null': null,
     };
 
     test('reads scalar values and defaults', () {
@@ -23,7 +28,10 @@ void main() {
     test('reads nullable numbers and dates', () {
       expect(json.asIntNullable('integer'), 4);
       expect(json.asDoubleNullable('double'), 3.0);
-      expect(json.asDateTimeNullable('date'), DateTime.parse(json['date'] as String));
+      expect(
+        json.asDateTimeNullable('date'),
+        DateTime.parse(json['date'] as String),
+      );
       expect(json.asDateTimeNullable('null'), isNull);
       expect(json.asDateTimeNullable('missing'), isNull);
     });

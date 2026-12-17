@@ -15,7 +15,13 @@ void main() {
     expect(client.options.connectTimeout, const Duration(seconds: 2));
     expect(client.options.receiveTimeout, const Duration(seconds: 3));
     expect(client.options.sendTimeout, const Duration(seconds: 4));
-    expect(client.options.headers[Headers.acceptHeader], Headers.jsonContentType);
-    expect(client.options.headers[Headers.contentTypeHeader], Headers.jsonContentType);
+    expect(
+      client.options.headers[Headers.acceptHeader],
+      Headers.jsonContentType,
+    );
+    expect(
+      client.options.headers[Headers.contentTypeHeader],
+      Headers.jsonContentType,
+    );
   });
 }

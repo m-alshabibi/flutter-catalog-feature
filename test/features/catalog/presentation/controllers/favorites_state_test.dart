@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_catalog_feature/core/error/failures.dart';
 import 'package:flutter_catalog_feature/features/catalog/presentation/controllers/favorites/favorites_state.dart';
+
 import '../../../../support/fixtures.dart';
 
 void main() {
@@ -31,4 +32,3 @@ void main() {
     expect(state.copyWith(clearFailure: true).failure, isNull);
   });
 }
-
