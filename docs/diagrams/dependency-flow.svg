@@ -1,0 +1,126 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050">
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#293234" stroke-width="1"/>
+  </pattern>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0 0L9 3L0 6Z" fill="#a1abad"/>
+  </marker>
+  <marker id="greenArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0 0L9 3L0 6Z" fill="#42c9a5"/>
+  </marker>
+  <style>
+    .title{font:700 42px Arial;fill:#f1f5f9}
+    .subtitle{font:15px Arial;fill:#94a3a8;letter-spacing:2px}
+    .heading{font:700 18px Arial;fill:#e2e8f0}
+    .label{font:700 16px Arial;fill:#e5eeee}
+    .body{font:14px Arial;fill:#bdc8ca}
+    .small{font:12px Arial;fill:#98a5a7}
+    .panel{fill:#171d1e;stroke:#526063;stroke-width:1.8}
+    .pres{fill:#172c42;stroke:#4d91d2;stroke-width:2}
+    .domain{fill:#18372b;stroke:#45b184;stroke-width:2.5}
+    .data{fill:#3b2a1b;stroke:#d58a48;stroke-width:2}
+    .infra{fill:#252333;stroke:#9583cb;stroke-width:2}
+    .line{fill:none;stroke:#a1abad;stroke-width:2.5;marker-end:url(#arrow)}
+    .greenline{fill:none;stroke:#42c9a5;stroke-width:3;marker-end:url(#greenArrow)}
+    .dashed{fill:none;stroke:#42c9a5;stroke-width:2.5;stroke-dasharray:9 7;marker-end:url(#greenArrow)}
+  </style>
+</defs>
+
+<rect width="1500" height="1050" fill="#111617"/>
+<rect width="1500" height="1050" fill="url(#grid)"/>
+
+<text x="80" y="75" class="title">Dependency Flow</text>
+<text x="82" y="108" class="subtitle">CLEAN ARCHITECTURE · DEPENDENCY INVERSION PRINCIPLE</text>
+
+<!-- Host -->
+<rect x="530" y="145" width="440" height="85" rx="10" class="panel"/>
+<text x="750" y="179" text-anchor="middle" class="label">HOST APPLICATION</text>
+<text x="750" y="204" text-anchor="middle" class="body">Feature Integration · User Context</text>
+
+<!-- Presentation -->
+<rect x="120" y="295" width="1260" height="135" rx="13" class="pres"/>
+<text x="150" y="329" class="heading">PRESENTATION LAYER</text>
+
+<rect x="170" y="350" width="300" height="58" rx="8" class="panel"/>
+<text x="320" y="375" text-anchor="middle" class="label">Pages &amp; Widgets</text>
+<text x="320" y="396" text-anchor="middle" class="small">UI Components</text>
+
+<rect x="600" y="350" width="300" height="58" rx="8" class="panel"/>
+<text x="750" y="375" text-anchor="middle" class="label">Cubits</text>
+<text x="750" y="396" text-anchor="middle" class="small">CatalogCubit · FavoritesCubit</text>
+
+<rect x="1030" y="350" width="300" height="58" rx="8" class="panel"/>
+<text x="1180" y="375" text-anchor="middle" class="label">Use Case Calls</text>
+<text x="1180" y="396" text-anchor="middle" class="small">Feature Operations</text>
+
+<path d="M750 230V295" class="line"/>
+<path d="M470 379H600" class="line"/>
+<path d="M900 379H1030" class="line"/>
+
+<!-- Domain -->
+<rect x="120" y="500" width="1260" height="220" rx="13" class="domain"/>
+<text x="150" y="535" class="heading">DOMAIN LAYER</text>
+<text x="1350" y="535" text-anchor="end" class="small">Core Business Logic · Framework Independent</text>
+
+<rect x="170" y="570" width="300" height="105" rx="8" class="panel"/>
+<text x="320" y="601" text-anchor="middle" class="label">Use Cases</text>
+<text x="320" y="627" text-anchor="middle" class="body">Catalog Operations</text>
+<text x="320" y="650" text-anchor="middle" class="body">Group &amp; Favorite Operations</text>
+
+<rect x="600" y="570" width="300" height="105" rx="8" class="panel"/>
+<text x="750" y="601" text-anchor="middle" class="label">Repository Contracts</text>
+<text x="750" y="627" text-anchor="middle" class="body">CatalogItemRepository</text>
+<text x="750" y="650" text-anchor="middle" class="body">GroupRepository · FavoriteRepository</text>
+
+<rect x="1030" y="570" width="300" height="105" rx="8" class="panel"/>
+<text x="1180" y="601" text-anchor="middle" class="label">Entities &amp; Results</text>
+<text x="1180" y="627" text-anchor="middle" class="body">Group · CatalogItem · Favorite</text>
+<text x="1180" y="650" text-anchor="middle" class="body">Result · FailureResult</text>
+
+<path d="M1180 430V470H320V570" class="line"/>
+<path d="M470 622H600" class="line"/>
+<path d="M900 622H1030" class="line"/>
+
+<!-- Data -->
+<rect x="120" y="785" width="1260" height="130" rx="13" class="data"/>
+<text x="150" y="820" class="heading">DATA LAYER</text>
+
+<rect x="170" y="840" width="350" height="55" rx="8" class="panel"/>
+<text x="345" y="864" text-anchor="middle" class="label">Repository Implementations</text>
+<text x="345" y="884" text-anchor="middle" class="small">RepositoryImpl Classes</text>
+
+<rect x="620" y="840" width="300" height="55" rx="8" class="panel"/>
+<text x="770" y="864" text-anchor="middle" class="label">Models &amp; Mappers</text>
+<text x="770" y="884" text-anchor="middle" class="small">Serialization · Mapping</text>
+
+<rect x="1020" y="840" width="310" height="55" rx="8" class="panel"/>
+<text x="1175" y="864" text-anchor="middle" class="label">Data Sources</text>
+<text x="1175" y="884" text-anchor="middle" class="small">Local · Remote</text>
+
+<!-- Contracts implemented -->
+<path d="M750 675V750H345V840" class="dashed"/>
+<text x="530" y="746" class="small">Implements contracts</text>
+<path d="M520 867H620" class="line"/>
+<path d="M920 867H1020" class="line"/>
+
+<!-- Infrastructure -->
+<rect x="170" y="955" width="490" height="70" rx="9" class="infra"/>
+<text x="415" y="984" text-anchor="middle" class="label">LOCAL INFRASTRUCTURE</text>
+<text x="415" y="1007" text-anchor="middle" class="body">Drift · SQLite</text>
+
+<rect x="840" y="955" width="490" height="70" rx="9" class="infra"/>
+<text x="1085" y="984" text-anchor="middle" class="label">REMOTE INFRASTRUCTURE</text>
+<text x="1085" y="1007" text-anchor="middle" class="body">Dio · REST API</text>
+
+<path d="M1100 895V930H415V955" class="line"/>
+<path d="M1240 895V930H1085V955" class="line"/>
+
+<!-- Principle callout -->
+<rect x="1090" y="145" width="330" height="85" rx="10" fill="#19352d" stroke="#42c9a5" stroke-width="2"/>
+<text x="1255" y="179" text-anchor="middle" class="label">Dependency Inversion</text>
+<text x="1255" y="204" text-anchor="middle" class="body">Depend on abstractions</text>
+
+<text x="750" y="1043" text-anchor="middle" class="small">Conceptual dependency map · Validate actual imports and registrations against source code</text>
+</svg>

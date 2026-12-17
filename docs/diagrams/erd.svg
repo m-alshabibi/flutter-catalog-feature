@@ -1,0 +1,173 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs>
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M50 0H0V50" fill="none" stroke="#343a3b" stroke-width="1"/>
+  </pattern>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .title{font:700 54px Arial;fill:#f1f5f9}
+    .subtitle{font:18px Arial;fill:#899397;letter-spacing:2px}
+    .entity{fill:#171b1c;stroke:#a0a8a9;stroke-width:2.5}
+    .core{fill:#171b1c;stroke:#42c9b0;stroke-width:3}
+    .head{fill:#373d3f}
+    .headtext{font:700 23px monospace;fill:#e2e8e8}
+    .field{fill:#222728}
+    .field2{fill:#1b2021}
+    .name{font:19px monospace;fill:#cbd2d2}
+    .type{font:19px monospace;fill:#df7654}
+    .number{fill:#d8c64c}
+    .bool{fill:#bd63c5}
+    .date{fill:#36b99c}
+    .nullable{font:15px monospace;fill:#8b9294}
+    .pill{fill:#3d4446}
+    .pilltext{font:13px Arial;font-weight:bold;fill:#dce4e4}
+    .fk{fill:#123f4b}
+    .fktext{fill:#5ac7e0}
+    .line{fill:none;stroke:#879294;stroke-width:3}
+    .dot{fill:#151a1b;stroke:#aab4b5;stroke-width:3}
+    .note{font:15px Arial;fill:#aab4b5}
+    .legend{font:14px Arial;fill:#c5cece}
+  </style>
+</defs>
+
+<rect width="1600" height="1100" fill="#111516"/>
+<rect width="1600" height="1100" fill="url(#grid)"/>
+
+<!-- Header -->
+<rect x="105" y="85" width="180" height="42" rx="21" fill="none" stroke="#42c9b0" stroke-width="2"/>
+<text x="195" y="113" text-anchor="middle" font-family="Arial" font-size="17" fill="#65dfc4">DATA MODEL</text>
+<text x="105" y="205" class="title">Database</text>
+<text x="105" y="268" class="title" fill="#aab2b4">Entity Relationship Diagram</text>
+<text x="108" y="310" class="subtitle">FLUTTER CATALOG FEATURE · CORE ENTITIES</text>
+
+<!-- Relationships behind entities -->
+<path d="M530 495 H605 V455 H690" class="line"/>
+<path d="M1100 550 H1170 V550 H1220" class="line"/>
+<circle cx="530" cy="495" r="9" class="dot"/>
+<circle cx="690" cy="455" r="9" class="dot"/>
+<circle cx="1100" cy="550" r="9" class="dot"/>
+<circle cx="1220" cy="550" r="9" class="dot"/>
+
+<!-- GROUP -->
+<rect x="105" y="390" width="425" height="410" rx="12" class="entity"/>
+<rect x="119" y="404" width="397" height="65" rx="7" class="head"/>
+<text x="318" y="446" text-anchor="middle" class="headtext">GROUP</text>
+
+<rect x="119" y="485" width="397" height="57" rx="5" class="field"/>
+<text x="140" y="522" class="name">id</text>
+<text x="340" y="522" class="type number">TEXT</text>
+<rect x="458" y="497" width="43" height="33" rx="16" class="pill"/>
+<text x="479" y="519" text-anchor="middle" class="pilltext">PK</text>
+
+<rect x="119" y="549" width="397" height="48" rx="5" class="field2"/>
+<text x="140" y="580" class="name">name</text>
+<text x="340" y="580" class="type">TEXT</text>
+
+<rect x="119" y="603" width="397" height="48" rx="5" class="field"/>
+<text x="140" y="634" class="name">description</text>
+<text x="340" y="634" class="type">TEXT</text>
+<text x="445" y="634" class="nullable">NULL</text>
+
+<rect x="119" y="657" width="397" height="48" rx="5" class="field2"/>
+<text x="140" y="688" class="name">imageUrl</text>
+<text x="340" y="688" class="type">TEXT</text>
+<text x="445" y="688" class="nullable">NULL</text>
+
+<rect x="119" y="711" width="397" height="48" rx="5" class="field"/>
+<text x="140" y="742" class="name">sortOrder</text>
+<text x="340" y="742" class="type number">INTEGER</text>
+
+<text x="140" y="785" class="note">isActive · createdAt · updatedAt</text>
+
+<!-- CATALOG ITEM CORE -->
+<rect x="682" y="350" width="420" height="560" rx="14" fill="none" stroke="#42c9b0" stroke-width="2" opacity=".3" filter="url(#glow)"/>
+<rect x="690" y="358" width="410" height="545" rx="12" class="core"/>
+<rect x="704" y="372" width="382" height="65" rx="7" fill="#24534c"/>
+<text x="895" y="414" text-anchor="middle" class="headtext">CATALOG_ITEM</text>
+<rect x="1000" y="382" width="70" height="27" rx="13" fill="#42c9b0"/>
+<text x="1035" y="401" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#102522">CORE</text>
+
+<rect x="704" y="453" width="382" height="52" rx="5" class="field"/>
+<text x="724" y="487" class="name">id</text>
+<text x="915" y="487" class="type number">TEXT</text>
+<rect x="1026" y="462" width="43" height="32" rx="16" class="pill"/>
+<text x="1047" y="484" text-anchor="middle" class="pilltext">PK</text>
+
+<rect x="704" y="511" width="382" height="52" rx="5" class="field2"/>
+<text x="724" y="545" class="name">groupId</text>
+<text x="915" y="545" class="type number">TEXT</text>
+<rect x="1026" y="520" width="43" height="32" rx="16" class="fk"/>
+<text x="1047" y="542" text-anchor="middle" class="pilltext fktext">FK</text>
+
+<rect x="704" y="569" width="382" height="43" rx="5" class="field"/>
+<text x="724" y="597" class="name">name</text>
+<text x="915" y="597" class="type">TEXT</text>
+
+<rect x="704" y="618" width="382" height="43" rx="5" class="field2"/>
+<text x="724" y="646" class="name">shortDescription</text>
+<text x="915" y="646" class="type">TEXT</text>
+
+<rect x="704" y="667" width="382" height="43" rx="5" class="field"/>
+<text x="724" y="695" class="name">longDescription</text>
+<text x="915" y="695" class="type">TEXT</text>
+
+<rect x="704" y="716" width="382" height="43" rx="5" class="field2"/>
+<text x="724" y="744" class="name">imageUrl</text>
+<text x="915" y="744" class="type">TEXT</text>
+
+<rect x="704" y="765" width="382" height="43" rx="5" class="field"/>
+<text x="724" y="793" class="name">gallery</text>
+<text x="915" y="793" class="type">JSON</text>
+
+<text x="724" y="845" class="note">sortOrder · isActive · isFeatured</text>
+<text x="724" y="873" class="note">metadata · createdAt · updatedAt</text>
+
+<!-- FAVORITES -->
+<rect x="1220" y="420" width="300" height="410" rx="12" class="entity"/>
+<rect x="1234" y="434" width="272" height="65" rx="7" class="head"/>
+<text x="1370" y="476" text-anchor="middle" class="headtext">FAVORITE</text>
+
+<rect x="1234" y="515" width="272" height="52" rx="5" class="field"/>
+<text x="1250" y="549" class="name">id</text>
+<text x="1370" y="549" class="type number">TEXT</text>
+<rect x="1450" y="525" width="43" height="32" rx="16" class="pill"/>
+<text x="1471" y="547" text-anchor="middle" class="pilltext">PK</text>
+
+<rect x="1234" y="573" width="272" height="52" rx="5" class="field2"/>
+<text x="1250" y="607" class="name">userId</text>
+<text x="1370" y="607" class="type number">TEXT</text>
+
+<rect x="1234" y="631" width="272" height="52" rx="5" class="field"/>
+<text x="1250" y="665" class="name">catalogItemId</text>
+<text x="1370" y="665" class="type number">TEXT</text>
+<rect x="1450" y="641" width="43" height="32" rx="16" class="fk"/>
+<text x="1471" y="663" text-anchor="middle" class="pilltext fktext">FK</text>
+
+<text x="1250" y="727" class="note">createdAt · updatedAt</text>
+<text x="1250" y="761" class="note">isSynced · isDeleted</text>
+
+<!-- Relationship labels -->
+<text x="558" y="470" class="note">1 : N</text>
+<text x="1120" y="525" class="note">1 : N</text>
+
+<!-- Legend -->
+<rect x="105" y="950" width="1415" height="90" rx="10" fill="#1b2021" stroke="#424b4d"/>
+<text x="135" y="986" font-family="Arial" font-size="16" font-weight="bold" fill="#e2e8e8">LEGEND</text>
+<rect x="270" y="970" width="40" height="28" rx="14" class="pill"/>
+<text x="290" y="989" text-anchor="middle" class="pilltext">PK</text>
+<text x="320" y="990" class="legend">Primary Key</text>
+<rect x="465" y="970" width="40" height="28" rx="14" class="fk"/>
+<text x="485" y="989" text-anchor="middle" class="pilltext fktext">FK</text>
+<text x="515" y="990" class="legend">Foreign Key</text>
+<text x="680" y="990" class="type number">INTEGER</text>
+<text x="770" y="990" class="legend">Numeric</text>
+<text x="880" y="990" class="type bool">BOOLEAN</text>
+<text x="970" y="990" class="legend">Boolean</text>
+<text x="1080" y="990" class="type date">DATETIME</text>
+<text x="1185" y="990" class="legend">Date / Time</text>
+<text x="135" y="1020" class="note">Logical data model · Field storage types and constraints should be confirmed against the Drift schema.</text>
+</svg>

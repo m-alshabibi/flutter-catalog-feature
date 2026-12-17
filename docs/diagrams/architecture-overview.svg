@@ -1,0 +1,125 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .heading { font: 700 27px Arial, sans-serif; fill: #0f172a; }
+      .subheading { font: 14px Arial, sans-serif; fill: #64748b; }
+      .layer { font: 700 16px Arial, sans-serif; fill: #334155; }
+      .card-title { font: 700 17px Arial, sans-serif; fill: #0f172a; }
+      .item { font: 14px Arial, sans-serif; fill: #334155; }
+      .small { font: 12px Arial, sans-serif; fill: #64748b; }
+      .boundary { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 8 6; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .presentation { fill: #eff6ff; stroke: #60a5fa; }
+      .domain { fill: #f0fdf4; stroke: #4ade80; }
+      .data { fill: #fff7ed; stroke: #fb923c; }
+      .infra { fill: #f5f3ff; stroke: #a78bfa; }
+      .external { fill: #f1f5f9; stroke: #94a3b8; }
+      .arrow { fill: none; stroke: #64748b; stroke-width: 2.2; marker-end: url(#arrow); }
+      .blue-arrow { fill: none; stroke: #2563eb; stroke-width: 2.2; marker-end: url(#blueArrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1050" fill="#ffffff"/>
+  <text x="800" y="52" text-anchor="middle" class="heading">Flutter Catalog Feature</text>
+  <text x="800" y="80" text-anchor="middle" class="subheading">High-Level Architecture · Clean Architecture · Offline-First</text>
+
+  <!-- Host application -->
+  <rect x="550" y="112" width="500" height="90" rx="14" class="external"/>
+  <text x="800" y="146" text-anchor="middle" class="card-title">Host Application</text>
+  <text x="800" y="173" text-anchor="middle" class="item">Provides user context · Integrates the feature · Owns app lifecycle</text>
+
+  <!-- Feature boundary -->
+  <rect x="75" y="235" width="1450" height="710" rx="22" class="boundary"/>
+  <text x="105" y="270" class="layer">FLUTTER CATALOG FEATURE</text>
+  <text x="1490" y="270" text-anchor="end" class="small">Reusable feature boundary</text>
+
+  <!-- Integration -->
+  <rect x="450" y="295" width="700" height="92" rx="12" class="card"/>
+  <text x="800" y="326" text-anchor="middle" class="card-title">Feature Integration &amp; Dependency Injection</text>
+  <text x="800" y="352" text-anchor="middle" class="item">CatalogFeature · GetIt · User ID injection · Cubit provisioning</text>
+  <text x="800" y="372" text-anchor="middle" class="small">Feature-level dependency registration and initialization</text>
+
+  <path d="M800 202 V295" class="blue-arrow"/>
+
+  <!-- Presentation -->
+  <rect x="115" y="425" width="1370" height="145" rx="14" class="presentation"/>
+  <text x="145" y="455" class="layer">PRESENTATION LAYER</text>
+
+  <rect x="155" y="475" width="280" height="72" rx="9" class="card"/>
+  <text x="295" y="503" text-anchor="middle" class="card-title">Pages &amp; Widgets</text>
+  <text x="295" y="527" text-anchor="middle" class="item">Catalog · Details · Favorites</text>
+
+  <rect x="490" y="475" width="280" height="72" rx="9" class="card"/>
+  <text x="630" y="503" text-anchor="middle" class="card-title">CatalogCubit</text>
+  <text x="630" y="527" text-anchor="middle" class="item">Catalog loading &amp; pagination</text>
+
+  <rect x="825" y="475" width="280" height="72" rx="9" class="card"/>
+  <text x="965" y="503" text-anchor="middle" class="card-title">FavoritesCubit</text>
+  <text x="965" y="527" text-anchor="middle" class="item">Favorite state &amp; updates</text>
+
+  <rect x="1160" y="475" width="280" height="72" rx="9" class="card"/>
+  <text x="1300" y="503" text-anchor="middle" class="card-title">Shared UI States</text>
+  <text x="1300" y="527" text-anchor="middle" class="item">Loading · Empty · Error</text>
+
+  <path d="M800 387 V410 H630 V475" class="arrow"/>
+  <path d="M800 410 H965 V475" class="arrow"/>
+
+  <!-- Domain -->
+  <rect x="115" y="610" width="1370" height="125" rx="14" class="domain"/>
+  <text x="145" y="640" class="layer">DOMAIN LAYER</text>
+
+  <rect x="155" y="658" width="350" height="58" rx="9" class="card"/>
+  <text x="330" y="683" text-anchor="middle" class="card-title">Entities &amp; Value Objects</text>
+  <text x="330" y="704" text-anchor="middle" class="item">Group · CatalogItem · Favorite · Result</text>
+
+  <rect x="625" y="658" width="350" height="58" rx="9" class="card"/>
+  <text x="800" y="683" text-anchor="middle" class="card-title">Use Cases</text>
+  <text x="800" y="704" text-anchor="middle" class="item">Application business operations</text>
+
+  <rect x="1095" y="658" width="350" height="58" rx="9" class="card"/>
+  <text x="1270" y="683" text-anchor="middle" class="card-title">Repository Contracts</text>
+  <text x="1270" y="704" text-anchor="middle" class="item">Catalog · Favorite repositories</text>
+
+  <path d="M630 547 V590 H800 V658" class="arrow"/>
+  <path d="M965 547 V590 H800" class="arrow"/>
+
+  <!-- Data -->
+  <rect x="115" y="775" width="1370" height="135" rx="14" class="data"/>
+  <text x="145" y="805" class="layer">DATA LAYER</text>
+
+  <rect x="155" y="825" width="350" height="65" rx="9" class="card"/>
+  <text x="330" y="851" text-anchor="middle" class="card-title">Repository Implementations</text>
+  <text x="330" y="874" text-anchor="middle" class="item">Coordinate local and remote sources</text>
+
+  <rect x="625" y="825" width="350" height="65" rx="9" class="card"/>
+  <text x="800" y="851" text-anchor="middle" class="card-title">Models &amp; Mappers</text>
+  <text x="800" y="874" text-anchor="middle" class="item">Data transfer and entity mapping</text>
+
+  <rect x="1095" y="825" width="350" height="65" rx="9" class="card"/>
+  <text x="1270" y="851" text-anchor="middle" class="card-title">Data Sources</text>
+  <text x="1270" y="874" text-anchor="middle" class="item">Local Data Source · Remote Data Source</text>
+
+  <path d="M1270 716 V825" class="arrow"/>
+  <path d="M800 716 V825" class="arrow"/>
+
+  <!-- Infrastructure -->
+  <rect x="115" y="965" width="650" height="65" rx="12" class="infra"/>
+  <text x="440" y="991" text-anchor="middle" class="card-title">Local Infrastructure</text>
+  <text x="440" y="1013" text-anchor="middle" class="item">Drift · SQLite · Offline cache · Pending synchronization</text>
+
+  <rect x="835" y="965" width="650" height="65" rx="12" class="infra"/>
+  <text x="1160" y="991" text-anchor="middle" class="card-title">Remote Infrastructure</text>
+  <text x="1160" y="1013" text-anchor="middle" class="item">Dio · REST API · Connectivity awareness</text>
+
+  <path d="M1190 890 V930 H440 V965" class="arrow"/>
+  <path d="M1350 890 V930 H1160 V965" class="arrow"/>
+
+  <text x="800" y="1044" text-anchor="middle" class="small">Conceptual architecture · Validate implementation-specific details against source code</text>
+</svg>
