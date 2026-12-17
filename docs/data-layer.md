@@ -16,9 +16,9 @@ The data layer implements domain repository contracts and isolates Drift and Dio
 
 Drift stores catalog and favorite data in SQLite. The database uses schema version 2 and enables foreign keys before opening.
 
-![Local persistence entity relationship diagram](diagrams/local-persistence-erd.svg)
+![Current catalog entity relationship diagram](diagrams/erd.svg)
 
-The table declarations in `app_database.dart` and the table files are the source of truth for this diagram.
+This diagram is a logical model, not an exact schema drawing. Two details differ from the Drift declarations: `gallery` is stored by a newline-joining converter (not JSON), and the diagram omits the unique key on (`userId`, `catalogItemId`) in the favorites table. The table declarations remain authoritative.
 
 | Table | Key fields and relationships |
 |---|---|

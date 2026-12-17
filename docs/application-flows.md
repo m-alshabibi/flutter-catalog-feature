@@ -9,24 +9,19 @@
 
 The feature does not determine the active user or own authentication.
 
-## Catalog browsing
+## Catalog and group loading
 
-`CatalogCubit.loadCatalog()` reads groups locally, emits them when available, and attempts a remote refresh.
+`CatalogCubit.loadCatalog()` reads groups locally, emits them when available, and attempts a remote refresh. The catalog flow also loads items for a group independently and refreshes loaded groups sequentially.
 
-![Catalog browse flow](diagrams/catalog-browse-flow.svg)
+![Catalog loading and per-group item refresh sequence](diagrams/catalog-sequence.png)
+
+The sequence is a broad illustration of the local-first catalog path. Its “Refresh Entire Catalog” label is imprecise: the current controller refreshes groups and then refreshes loaded groups one at a time; it does not call the unused whole-catalog refresh use case.
+
+![Group loading and refresh sequence](diagrams/group-sequence.png)
+
+This sequence depicts group retrieval and refresh through `GroupRepository` and its data sources. It complements the catalog sequence; it does not describe loading an individual group's items.
 
 The host receives group selection through `CatalogPage.onGroupTap` and owns the resulting route.
-
-## Per-group items
-
-A group view calls `loadGroupItems(groupId)` when that group becomes relevant. The Cubit:
-
-1. Reads the group's local items.
-2. Emits local data with refreshing state when available.
-3. Refreshes only that group remotely.
-4. Re-reads and updates the group's independent state.
-
-`refreshCatalog()` refreshes the group list and then refreshes loaded groups sequentially; unloaded groups remain unloaded.
 
 ## Item details
 
@@ -40,13 +35,11 @@ The repository reads the local database first and fetches remotely only on a loc
 
 An add operation creates or updates a local favorite record, attempts pending-favorite synchronization, updates favorite IDs, and re-reads resolved favorite items. A remove operation updates local state and removes the item from the current favorite item list.
 
-![Favorite mutation flow](diagrams/favorite-mutation-flow.svg)
+![Favorites synchronization sequence](diagrams/favorites-sequence.png)
 
-This flow records pending local operations and synchronizes when refresh or mutation paths invoke the repository. It is not a lifecycle-independent background synchronization guarantee.
+The sequence shows pending changes being sent before remote favorites are fetched and resolved to catalog items. Synchronization is invoked by repository mutation/refresh paths; it is not a lifecycle-independent background service.
 
 ## Navigation and ownership
-
-![Navigation and ownership](diagrams/navigation-and-ownership.svg)
 
 | Concern | Owner |
 |---|---|
