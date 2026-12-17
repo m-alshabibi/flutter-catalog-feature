@@ -4,9 +4,15 @@
 
 Flutter Catalog Feature is a reusable package embedded in a host Flutter application. It separates catalog rules, presentation state, data access, and external infrastructure.
 
-![Clean Architecture dependency map](diagrams/clean-architecture.svg)
+![Flutter Catalog Feature architecture overview](diagrams/architecture-overview.svg)
 
-The diagram shows compile-time dependencies and feature-level GetIt composition. Presentation and data depend toward domain abstractions; infrastructure details are registered through dependency injection.
+The overview shows the host boundary and the feature layers. **Diagram accuracy note:** the `CatalogCubit` card mentions pagination, but pagination is not implemented; the current controller loads groups and items independently by group.
+
+## Dependency direction
+
+![Dependency flow and repository abstractions](diagrams/dependency-flow.svg)
+
+The diagram shows presentation use-case calls and data implementations of domain repository contracts. It is a high-level view: the presentation box lists `CatalogCubit` and `FavoritesCubit` but omits the item-scoped `CatalogItemDetailsCubit`.
 
 ## Layers
 
@@ -39,21 +45,13 @@ The feature exposes:
 - `FavoritesPage` for the current user's favorites.
 - `CatalogFeature` to provide shared `CatalogCubit` and `FavoritesCubit` providers.
 
-`CatalogItemDetailsCubit` is item scoped and created through a parameterized GetIt factory.
+`CatalogItemDetailsCubit` is item scoped and created through a parameterized GetIt factory. Navigation remains a host responsibility.
 
-Navigation remains a host responsibility. The feature exposes callbacks for host-owned navigation decisions.
-
-## Domain
+## Domain and data
 
 Domain code contains entities, use cases, repository contracts, and shared `Result<T>`/failure types. It does not import Flutter widgets, Drift, Dio, GetIt, or infrastructure exceptions.
 
-Repository contracts cover groups, catalog items, and favorites. Composite use cases resolve favorite relationships into catalog item records.
-
-## Data
-
-The data layer implements repository contracts and coordinates Drift local sources, Dio remote sources, model/entity mapping, exception-to-failure translation, and favorite synchronization metadata.
-
-See [Data layer](data-layer.md) for storage and synchronization details.
+The data layer implements repository contracts and coordinates Drift local sources, Dio remote sources, model/entity mapping, exception-to-failure translation, and favorite synchronization metadata. See [Data layer](data-layer.md) for storage details.
 
 ## Dependency injection
 
