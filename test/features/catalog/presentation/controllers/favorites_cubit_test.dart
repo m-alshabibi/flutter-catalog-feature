@@ -6,6 +6,7 @@ import 'package:flutter_catalog_feature/features/catalog/domain/usecases/get_fav
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh_favorites_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/remove_favorite_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/presentation/controllers/favorites/favorites_cubit.dart';
+
 import '../../../../support/fake_repositories.dart';
 import '../../../../support/fixtures.dart';
 
@@ -15,7 +16,10 @@ class UpdatingFavoriteRepository extends FakeFavoriteRepository {
     final current = (favoritesResult as Success<List<FavoriteEntity>>).data;
     lastUserId = userId;
     lastCatalogItemId = catalogItemId;
-    favoritesResult = Success([...current, makeFavorite(catalogItemId: catalogItemId)]);
+    favoritesResult = Success([
+      ...current,
+      makeFavorite(catalogItemId: catalogItemId),
+    ]);
     return const Success(null);
   }
 }
@@ -28,7 +32,8 @@ void main() {
   setUp(() {
     favorites = UpdatingFavoriteRepository()
       ..favoritesResult = Success([makeFavorite()]);
-    items = FakeCatalogItemRepository()..itemsByIdsResult = Success([makeItem()]);
+    items = FakeCatalogItemRepository()
+      ..itemsByIdsResult = Success([makeItem()]);
     cubit = FavoritesCubit(
       userId: 'user-1',
       getFavoriteCatalogItemsUseCase: GetFavoriteCatalogItemsUseCase(

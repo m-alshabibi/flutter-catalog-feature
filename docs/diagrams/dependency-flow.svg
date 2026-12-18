@@ -49,7 +49,7 @@
 
 <rect x="600" y="350" width="300" height="58" rx="8" class="panel"/>
 <text x="750" y="375" text-anchor="middle" class="label">Cubits</text>
-<text x="750" y="396" text-anchor="middle" class="small">CatalogCubit · FavoritesCubit</text>
+<text x="750" y="396" text-anchor="middle" class="small">Catalog · Favorites · Details Cubits</text>
 
 <rect x="1030" y="350" width="300" height="58" rx="8" class="panel"/>
 <text x="1180" y="375" text-anchor="middle" class="label">Use Case Calls</text>

@@ -6,7 +6,7 @@ The feature uses Cubit from `flutter_bloc` with handwritten Dart state classes a
 
 ![Cubit state model](diagrams/cubit-state-model.svg)
 
-The diagram summarizes controller and state relationships. State fields remain the implementation source of truth.
+The diagram summarizes shared load flags. Refresh-failure reporting varies by controller: `FavoritesCubit` records a refresh failure while retaining favorites; `CatalogCubit` retains cached groups/items without setting a failure when refresh fails with local data. State fields remain the implementation source of truth.
 
 ## Shared loading state
 

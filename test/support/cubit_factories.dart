@@ -10,6 +10,7 @@ import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh_favorites_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/refresh_groups_use_case.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/usecases/remove_favorite_use_case.dart';
+
 import 'fake_repositories.dart';
 
 CatalogCubit createCatalogCubit({
@@ -22,7 +23,9 @@ CatalogCubit createCatalogCubit({
     getGroupsUseCase: GetGroupsUseCase(groupRepository),
     refreshGroupsUseCase: RefreshGroupsUseCase(groupRepository),
     getCatalogItemsUseCase: GetCatalogItemsUseCase(itemRepository),
-    refreshCatalogItemsByGroupUseCase: RefreshCatalogItemsByGroupUseCase(itemRepository),
+    refreshCatalogItemsByGroupUseCase: RefreshCatalogItemsByGroupUseCase(
+      itemRepository,
+    ),
   );
 }
 

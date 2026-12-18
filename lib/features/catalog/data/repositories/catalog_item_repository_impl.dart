@@ -18,14 +18,11 @@ class CatalogItemRepositoryImpl implements CatalogItemRepository {
   final GroupRepository _groupRepository;
 
   CatalogItemRepositoryImpl({
-    required CatalogItemLocalDataSource localDataSource,
-    required CatalogItemRemoteDataSource remoteDataSource,
-    required GroupLocalDataSource groupLocalDataSource,
-    required GroupRepository groupRepository,
-  }) : _localDataSource = localDataSource,
-       _remoteDataSource = remoteDataSource,
-       _groupLocalDataSource = groupLocalDataSource,
-       _groupRepository = groupRepository;
+    required this._localDataSource,
+    required this._remoteDataSource,
+    required this._groupLocalDataSource,
+    required this._groupRepository,
+  });
 
   @override
   Future<Result<CatalogItemsByGroup>> getAllCatalogItems() async {
@@ -89,10 +86,7 @@ class CatalogItemRepositoryImpl implements CatalogItemRepository {
 
       await _localDataSource.saveCatalogItems(remoteItems);
 
-      return Success<List<CatalogItemEntity>>([
-        ...localItems,
-        ...remoteItems,
-      ]);
+      return Success<List<CatalogItemEntity>>([...localItems, ...remoteItems]);
     } on AppException catch (exception) {
       return FailureResult<List<CatalogItemEntity>>(
         ExceptionToFailureMapper.map(exception),
@@ -126,9 +120,7 @@ class CatalogItemRepositoryImpl implements CatalogItemRepository {
         ExceptionToFailureMapper.map(exception),
       );
     } catch (error) {
-      return FailureResult<CatalogItemEntity>(
-        UnknownFailure(error.toString()),
-      );
+      return FailureResult<CatalogItemEntity>(UnknownFailure(error.toString()));
     }
   }
 
@@ -173,9 +165,7 @@ class CatalogItemRepositoryImpl implements CatalogItemRepository {
     }
   }
 
-  Future<Result<void>> _ensureParentGroups(
-    List<CatalogItemModel> items,
-  ) async {
+  Future<Result<void>> _ensureParentGroups(List<CatalogItemModel> items) async {
     final requiredGroupIds = items.map((item) => item.groupId).toSet();
     if (requiredGroupIds.isEmpty) return const Success<void>(null);
 
@@ -198,7 +188,9 @@ class CatalogItemRepositoryImpl implements CatalogItemRepository {
 
     if (unresolvedGroupIds.isNotEmpty) {
       return const FailureResult<void>(
-        NotFoundFailure('A catalog item references a group that does not exist.'),
+        NotFoundFailure(
+          'A catalog item references a group that does not exist.',
+        ),
       );
     }
 

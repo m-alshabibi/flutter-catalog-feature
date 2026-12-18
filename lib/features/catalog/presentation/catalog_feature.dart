@@ -25,6 +25,7 @@ class CatalogFeature extends StatelessWidget {
           create: (_) => getIt<CatalogCubit>()..loadCatalog(),
         ),
         BlocProvider<FavoritesCubit>(
+          lazy: false,
           create: (_) => getIt<FavoritesCubit>(param1: userId)..loadFavorites(),
         ),
       ],

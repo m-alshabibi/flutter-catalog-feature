@@ -7,7 +7,7 @@
 <text id="FLUTTER CATALOG FEATURE" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="113" y="75.25">FLUTTER CATALOG FEATURE</tspan></text>
 <text id="STATE MACHINE" fill="#81E7A6" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="18" font-weight="500" letter-spacing="0em"><tspan x="1395" y="75.25">STATE MACHINE</tspan></text>
 <text id="Cubit States" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="72" font-weight="bold" letter-spacing="0em"><tspan x="64" y="165.682">Cubit States</tspan></text>
-<text id="First load and refresh use separate flags so existing content can stay visible." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" letter-spacing="0em"><tspan x="66" y="212.091">First load and refresh use separate flags so existing content can stay visible.</tspan></text>
+<text id="First load and refresh use separate flags; refresh-failure reporting varies by Cubit." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="25" letter-spacing="0em"><tspan x="66" y="212.091">First load and refresh use separate flags; refresh-failure reporting varies by Cubit.</tspan></text>
 </g>
 <g id="Diagram">
 <text id="01 / NORMAL PATH" fill="#85AEFF" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="64" y="272.375">01 / NORMAL PATH</tspan></text>
@@ -118,12 +118,13 @@
 <g id="err glyph_2">
 <path id="Vector_18" d="M857 615V619M857 621V621.1M857 610L865 624H849L857 610Z" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#FF909B"/>
 </g>
-<text id="REFRESH FAILED_2" fill="#FF909B" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="874" y="622.625">REFRESH FAILED</tspan></text>
+<text id="REFRESH FAILED / FAVORITES_2" fill="#FF909B" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="15" font-weight="500" letter-spacing="0em"><tspan x="874" y="622.625">REFRESH FAILED / FAVORITES</tspan></text>
 </g>
 <text id="error / retry_4" fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="29" font-weight="600" letter-spacing="0em"><tspan x="847" y="660.045">error / retry</tspan></text>
 <text id="hasLoaded: true isLoading: false" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="847" y="689.375">hasLoaded: true     isLoading: false</tspan></text>
 <text id="isRefreshing: false failure: set_2" fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="IBM Plex Mono" font-size="17" font-weight="500" letter-spacing="0em"><tspan x="847" y="716.375">isRefreshing: false failure: set</tspan></text>
-<text id="Keep existing content. Retry starts refreshing again." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" letter-spacing="0em"><tspan x="847" y="743.545">Keep existing content. Retry starts refreshing again.</tspan></text>
+<text id="FavoritesCubit retains content and records the failure." fill="#F1F5FF" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" letter-spacing="0em"><tspan x="847" y="743.545">FavoritesCubit retains content and records the failure.</tspan></text>
+<text id="CatalogCubit keeps cached content without setting refresh failure." fill="#A9B6D0" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="847" y="770.545">CatalogCubit keeps cached content without setting refresh failure.</tspan></text>
 </g>
 <g id="EMPTY IS A RESULT" filter="url(#filter6_d_118_34)">
 <rect x="64" y="807" width="1472" height="69" rx="15" fill="#121A33"/>

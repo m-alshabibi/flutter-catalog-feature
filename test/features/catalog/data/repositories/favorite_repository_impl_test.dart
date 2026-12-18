@@ -16,8 +16,7 @@ class MockFavoriteLocalDataSource extends Mock
 class MockFavoriteRemoteDataSource extends Mock
     implements FavoriteRemoteDataSource {}
 
-class MockCatalogItemRepository extends Mock
-    implements CatalogItemRepository {}
+class MockCatalogItemRepository extends Mock implements CatalogItemRepository {}
 
 void main() {
   late MockFavoriteLocalDataSource localDataSource;
@@ -248,7 +247,9 @@ void main() {
         );
 
         when(() => catalogItemRepository.getCatalogItemsByIds({'item-1'}))
-            .thenAnswer((_) async => Success<List<CatalogItemEntity>>([catalogItem]));
+            .thenAnswer(
+              (_) async => Success<List<CatalogItemEntity>>([catalogItem]),
+            );
 
         when(
           () => localDataSource.syncFavorites(

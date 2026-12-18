@@ -25,7 +25,9 @@ void main() {
   });
 
   test('maps an unclassified AppException to UnknownFailure', () {
-    final failure = ExceptionToFailureMapper.map(const CustomException('custom'));
+    final failure = ExceptionToFailureMapper.map(
+      const CustomException('custom'),
+    );
     expect(failure, isA<UnknownFailure>());
   });
 }

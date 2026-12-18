@@ -24,7 +24,9 @@ class CallbackHttpAdapter implements HttpClientAdapter {
     return ResponseBody.fromString(
       jsonEncode(data),
       statusCode,
-      headers: {Headers.contentTypeHeader: [Headers.jsonContentType]},
+      headers: {
+        Headers.contentTypeHeader: [Headers.jsonContentType],
+      },
     );
   }
 }

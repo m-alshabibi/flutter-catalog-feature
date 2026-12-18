@@ -19,26 +19,32 @@ class FakeConnectivity implements Connectivity {
 
 void main() {
   test('reports disconnected only when all results are none', () async {
-    final offline = NetworkInfoImpl(FakeConnectivity(
-      () async => [ConnectivityResult.none],
-      const Stream.empty(),
-    ));
-    final online = NetworkInfoImpl(FakeConnectivity(
-      () async => [ConnectivityResult.wifi, ConnectivityResult.none],
-      const Stream.empty(),
-    ));
+    final offline = NetworkInfoImpl(
+      FakeConnectivity(
+        () async => [ConnectivityResult.none],
+        const Stream.empty(),
+      ),
+    );
+    final online = NetworkInfoImpl(
+      FakeConnectivity(
+        () async => [ConnectivityResult.wifi, ConnectivityResult.none],
+        const Stream.empty(),
+      ),
+    );
     expect(await offline.isConnected, isFalse);
     expect(await online.isConnected, isTrue);
   });
 
   test('maps connectivity stream values to connection booleans', () async {
-    final info = NetworkInfoImpl(FakeConnectivity(
-      () async => [ConnectivityResult.none],
-      Stream.fromIterable([
-        [ConnectivityResult.none],
-        [ConnectivityResult.mobile],
-      ]),
-    ));
+    final info = NetworkInfoImpl(
+      FakeConnectivity(
+        () async => [ConnectivityResult.none],
+        Stream.fromIterable([
+          [ConnectivityResult.none],
+          [ConnectivityResult.mobile],
+        ]),
+      ),
+    );
     expect(await info.onStatusChange.toList(), [false, true]);
   });
 }

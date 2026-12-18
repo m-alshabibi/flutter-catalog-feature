@@ -58,7 +58,7 @@
 
   <rect x="490" y="475" width="280" height="72" rx="9" class="card"/>
   <text x="630" y="503" text-anchor="middle" class="card-title">CatalogCubit</text>
-  <text x="630" y="527" text-anchor="middle" class="item">Catalog loading &amp; pagination</text>
+  <text x="630" y="527" text-anchor="middle" class="item">Groups &amp; per-group item loading</text>
 
   <rect x="825" y="475" width="280" height="72" rx="9" class="card"/>
   <text x="965" y="503" text-anchor="middle" class="card-title">FavoritesCubit</text>
@@ -116,7 +116,7 @@
 
   <rect x="835" y="965" width="650" height="65" rx="12" class="infra"/>
   <text x="1160" y="991" text-anchor="middle" class="card-title">Remote Infrastructure</text>
-  <text x="1160" y="1013" text-anchor="middle" class="item">Dio · REST API · Connectivity awareness</text>
+  <text x="1160" y="1013" text-anchor="middle" class="item">Dio · REST API</text>
 
   <path d="M1190 890 V930 H440 V965" class="arrow"/>
   <path d="M1350 890 V930 H1160 V965" class="arrow"/>

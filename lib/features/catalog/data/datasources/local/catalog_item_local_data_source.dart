@@ -56,8 +56,7 @@ class CatalogItemLocalDataSourceImpl implements CatalogItemLocalDataSource {
   Future<List<CatalogItemModel>> getCatalogItems(String groupId) async {
     final query = _database.select(_database.catalogItemsTable)
       ..where(
-        (table) =>
-            table.groupId.equals(groupId) & table.isActive.equals(true),
+        (table) => table.groupId.equals(groupId) & table.isActive.equals(true),
       )
       ..orderBy([
         (table) => OrderingTerm.asc(table.sortOrder),
@@ -129,9 +128,7 @@ class CatalogItemLocalDataSourceImpl implements CatalogItemLocalDataSource {
             const CatalogItemsTableCompanion(isActive: Value(false)),
           );
         } else {
-          await (update
-                ..where((table) => table.id.isNotIn(receivedIds)))
-              .write(
+          await (update..where((table) => table.id.isNotIn(receivedIds))).write(
             const CatalogItemsTableCompanion(isActive: Value(false)),
           );
         }
@@ -140,15 +137,11 @@ class CatalogItemLocalDataSourceImpl implements CatalogItemLocalDataSource {
           const CatalogItemsTableCompanion(isActive: Value(false)),
         );
       } else {
-        await (update
-              ..where(
-                (table) =>
-                    table.groupId.equals(groupId) &
-                    table.id.isNotIn(receivedIds),
-              ))
-            .write(
-          const CatalogItemsTableCompanion(isActive: Value(false)),
-        );
+        await (update..where(
+              (table) =>
+                  table.groupId.equals(groupId) & table.id.isNotIn(receivedIds),
+            ))
+            .write(const CatalogItemsTableCompanion(isActive: Value(false)));
       }
     });
   }

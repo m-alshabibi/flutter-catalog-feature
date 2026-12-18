@@ -2,18 +2,17 @@
 ///
 /// Import this library from the host application instead of depending on
 /// internal feature paths.
+library;
+
 export 'features/catalog/di/injection_container.dart'
     show initCatalogDependencies;
-
 export 'features/catalog/domain/entities/catalog_item_entity.dart';
 export 'features/catalog/domain/entities/group_entity.dart';
-
 export 'features/catalog/presentation/catalog_feature.dart';
 export 'features/catalog/presentation/pages/catalog_item_details_page.dart';
 export 'features/catalog/presentation/pages/catalog_page.dart';
 export 'features/catalog/presentation/pages/favorites_page.dart';
 export 'features/catalog/presentation/pages/group_catalog_page.dart';
-
 export 'features/catalog/presentation/widgets/catalog_item_details/catalog_item_details_view.dart';
 export 'features/catalog/presentation/widgets/catalog_items/catalog_item_card.dart'
     show CatalogItemCardBuilder;

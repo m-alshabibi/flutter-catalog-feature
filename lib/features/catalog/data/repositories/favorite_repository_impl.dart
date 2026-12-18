@@ -19,12 +19,10 @@ class FavoriteRepositoryImpl implements FavoriteRepository {
   final CatalogItemRepository _catalogItemRepository;
 
   FavoriteRepositoryImpl({
-    required FavoriteLocalDataSource localDataSource,
-    required FavoriteRemoteDataSource remoteDataSource,
-    required CatalogItemRepository catalogItemRepository,
-  }) : _localDataSource = localDataSource,
-       _remoteDataSource = remoteDataSource,
-       _catalogItemRepository = catalogItemRepository;
+    required this._localDataSource,
+    required this._remoteDataSource,
+    required this._catalogItemRepository,
+  });
 
   @override
   Future<Result<List<FavoriteEntity>>> getFavorites(String userId) async {
@@ -100,14 +98,12 @@ class FavoriteRepositoryImpl implements FavoriteRepository {
         final catalogItemsResult = await _catalogItemRepository
             .getCatalogItemsByIds(catalogItemIds);
 
-        if (catalogItemsResult
-            is FailureResult<List<CatalogItemEntity>>) {
+        if (catalogItemsResult is FailureResult<List<CatalogItemEntity>>) {
           return FailureResult<void>(catalogItemsResult.failure);
         }
 
         final cachedItemIds =
-            (catalogItemsResult as Success<List<CatalogItemEntity>>)
-                .data
+            (catalogItemsResult as Success<List<CatalogItemEntity>>).data
                 .map((item) => item.id)
                 .toSet();
 

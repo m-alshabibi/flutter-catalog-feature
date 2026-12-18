@@ -1,5 +1,5 @@
-import 'package:flutter_catalog_feature/core/result/result.dart';
 import 'package:flutter_catalog_feature/core/error/failures.dart';
+import 'package:flutter_catalog_feature/core/result/result.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/catalog_item_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/favorite_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/group_entity.dart';
@@ -27,12 +27,12 @@ class FakeGroupRepository implements GroupRepository {
 }
 
 class FakeCatalogItemRepository implements CatalogItemRepository {
-  Result<Map<String, List<CatalogItemEntity>>> allItemsResult = const Success({});
+  Result<Map<String, List<CatalogItemEntity>>> allItemsResult = const Success(
+    {},
+  );
   Result<List<CatalogItemEntity>> itemsResult = const Success([]);
   Result<List<CatalogItemEntity>> itemsByIdsResult = const Success([]);
-  Result<CatalogItemEntity> itemResult = FailureResult(
-    const FailureForTest(),
-  );
+  Result<CatalogItemEntity> itemResult = FailureResult(const FailureForTest());
   Result<void> refreshAllResult = const Success(null);
   Result<void> refreshGroupResult = const Success(null);
 
@@ -47,20 +47,25 @@ class FakeCatalogItemRepository implements CatalogItemRepository {
   String? lastItemId;
 
   @override
-  Future<Result<Map<String, List<CatalogItemEntity>>>> getAllCatalogItems() async {
+  Future<Result<Map<String, List<CatalogItemEntity>>>>
+  getAllCatalogItems() async {
     getAllCalls++;
     return allItemsResult;
   }
 
   @override
-  Future<Result<List<CatalogItemEntity>>> getCatalogItems(String groupId) async {
+  Future<Result<List<CatalogItemEntity>>> getCatalogItems(
+    String groupId,
+  ) async {
     getItemsCalls++;
     lastGroupId = groupId;
     return itemsResult;
   }
 
   @override
-  Future<Result<List<CatalogItemEntity>>> getCatalogItemsByIds(Set<String> ids) async {
+  Future<Result<List<CatalogItemEntity>>> getCatalogItemsByIds(
+    Set<String> ids,
+  ) async {
     getByIdsCalls++;
     lastIds = ids;
     return itemsByIdsResult;
@@ -115,7 +120,10 @@ class FakeFavoriteRepository implements FavoriteRepository {
   }
 
   @override
-  Future<Result<void>> removeFavorite(String userId, String catalogItemId) async {
+  Future<Result<void>> removeFavorite(
+    String userId,
+    String catalogItemId,
+  ) async {
     removeCalls++;
     lastUserId = userId;
     lastCatalogItemId = catalogItemId;

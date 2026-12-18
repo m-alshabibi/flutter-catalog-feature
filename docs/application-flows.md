@@ -11,11 +11,11 @@ The feature does not determine the active user or own authentication.
 
 ## Catalog and group loading
 
-`CatalogCubit.loadCatalog()` reads groups locally, emits them when available, and attempts a remote refresh. The catalog flow also loads items for a group independently and refreshes loaded groups sequentially.
+`CatalogCubit.loadCatalog()` reads groups locally, emits them when available, and attempts a remote refresh. Selecting a group loads that group's items locally before attempting a remote refresh.
 
-![Catalog loading and per-group item refresh sequence](diagrams/catalog-sequence.png)
+![Catalog and per-group item loading sequence](diagrams/catalog-sequence.svg)
 
-The sequence is a broad illustration of the local-first catalog path. Its “Refresh Entire Catalog” label is imprecise: the current controller refreshes groups and then refreshes loaded groups one at a time; it does not call the unused whole-catalog refresh use case.
+The sequence shows initial group loading and per-group item refresh. Pull-to-refresh refreshes groups and then previously loaded groups sequentially; it does not fetch every catalog item in one whole-catalog request.
 
 ![Group loading and refresh sequence](diagrams/group-sequence.png)
 

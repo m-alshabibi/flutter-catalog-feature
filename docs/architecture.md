@@ -6,7 +6,7 @@ Flutter Catalog Feature is a reusable package embedded in a host Flutter applica
 
 ![Flutter Catalog Feature architecture overview](diagrams/architecture-overview.svg)
 
-The overview shows the host boundary and the feature layers. **Diagram accuracy note:** the `CatalogCubit` card mentions pagination, but pagination is not implemented; the current controller loads groups and items independently by group.
+The overview shows the host boundary and the feature layers. Catalog items are loaded independently by group; pagination is not implemented. The diagram is a high-level view and does not show the item-scoped `CatalogItemDetailsCubit`.
 
 ## Dependency direction
 
@@ -71,6 +71,8 @@ initCatalogDependencies(
 | `CatalogCubit` | Factory |
 | `FavoritesCubit` | Parameterized factory with `userId` |
 | `CatalogItemDetailsCubit` | Parameterized factory with `itemId` |
+
+`NetworkInfo` is registered as a connectivity abstraction, but current repository requests are not gated by connectivity state.
 
 Place `CatalogFeature` above `MaterialApp` so host-created routes remain below the shared Catalog and Favorites providers.
 

@@ -208,7 +208,12 @@ void main() {
       when(() => remoteDataSource.getAllCatalogItems())
           .thenAnswer((_) async => groupedItems);
 
-      when(() => localDataSource.saveCatalogItems(items))
+      final requiredGroupIds = items.map((item) => item.groupId).toSet();
+
+      when(() => groupLocalDataSource.getStoredGroupIds(any()))
+          .thenAnswer((_) async => requiredGroupIds);
+
+      when(() => localDataSource.syncCatalogItems(any()))
           .thenAnswer((_) async {});
 
       final result = await repository.refreshCatalogItems();
@@ -216,7 +221,7 @@ void main() {
       expect(result, isA<Success<void>>());
 
       verify(() => remoteDataSource.getAllCatalogItems()).called(1);
-      verify(() => localDataSource.saveCatalogItems(items)).called(1);
+      verify(() => localDataSource.syncCatalogItems(items)).called(1);
     });
 
     test('should map remote AppException and skip local saving', () async {
@@ -237,9 +242,16 @@ void main() {
       when(() => remoteDataSource.getAllCatalogItems())
           .thenAnswer((_) async => groupedItems);
 
-      when(() => localDataSource.saveCatalogItems(items))
+      when(() => localDataSource.syncCatalogItems(any()))
           .thenThrow(const CacheException());
 
+      final requiredGroupIds = groupedItems.values
+          .expand((items) => items)
+          .map((item) => item.groupId)
+          .toSet();
+
+      when(() => groupLocalDataSource.getStoredGroupIds(any()))
+          .thenAnswer((_) async => requiredGroupIds);
       final result = await repository.refreshCatalogItems();
 
       expect(result, isA<FailureResult<void>>());
@@ -259,7 +271,7 @@ void main() {
       when(() => groupLocalDataSource.getStoredGroupIds({'group-1'}))
           .thenAnswer((_) async => {'group-1'});
 
-      when(() => localDataSource.saveCatalogItems([item1]))
+      when(() => localDataSource.syncCatalogItems([item1], groupId: 'group-1'))
           .thenAnswer((_) async {});
 
       final result = await repository.refreshCatalogItemsByGroup('group-1');
@@ -267,7 +279,9 @@ void main() {
       expect(result, isA<Success<void>>());
 
       verify(() => remoteDataSource.getCatalogItems('group-1')).called(1);
-      verify(() => localDataSource.saveCatalogItems([item1])).called(1);
+      verify(
+        () => localDataSource.syncCatalogItems([item1], groupId: 'group-1'),
+      ).called(1);
     });
 
     test(
@@ -295,7 +309,7 @@ void main() {
       when(() => groupLocalDataSource.getStoredGroupIds({'group-1'}))
           .thenAnswer((_) async => {'group-1'});
 
-      when(() => localDataSource.saveCatalogItems([item1]))
+      when(() => localDataSource.syncCatalogItems([item1], groupId: 'group-1'))
           .thenThrow(const CacheException());
 
       final result = await repository.refreshCatalogItemsByGroup('group-1');
