@@ -1,5 +1,5 @@
-import 'package:flutter_catalog_feature/core/result/result.dart';
 import 'package:flutter_catalog_feature/core/error/failures.dart';
+import 'package:flutter_catalog_feature/core/result/result.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/catalog_item_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/favorite_entity.dart';
 import 'package:flutter_catalog_feature/features/catalog/domain/entities/group_entity.dart';
