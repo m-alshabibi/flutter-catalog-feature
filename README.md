@@ -1,8 +1,16 @@
-# Flutter Catalog Feature
+<p align="center">
+  <img
+    src="docs/assets/branding/LOGO-FCF.png"
+    alt="Flutter Catalog Feature"
+    width="560"
+  />
+</p>
 
-**A reusable, offline-capable catalog feature for Flutter host applications.**
+<p align="center">
+  <strong>A reusable, offline-capable catalog feature for Flutter host applications.</strong>
+</p>
 
-Flutter Catalog Feature provides catalog groups, item details, and user-specific favorites. It is a feature module, not a standalone application; `example/` demonstrates a host integration.
+Flutter Catalog Feature provides catalog groups, item details, and user-specific favorites. It is designed as a reusable feature module, not a standalone application. The example/ directory demonstrates integration into a host application.
 
 ## What the feature provides
 
