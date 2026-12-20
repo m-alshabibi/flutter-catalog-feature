@@ -2,12 +2,20 @@
   <img
     src="docs/assets/branding/LOGO-FCF.png"
     alt="Flutter Catalog Feature"
-    width="560"
+    width="760"
   />
 </p>
 
 <p align="center">
   <strong>A reusable, offline-capable catalog feature for Flutter host applications.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Architecture-Clean%20Architecture-6C63FF" />
+  <img src="https://img.shields.io/badge/Offline--First-Supported-2E8B57" />
+ 
 </p>
 
 Flutter Catalog Feature provides catalog groups, item details, and user-specific favorites. It is designed as a reusable feature module, not a standalone application. The example/ directory demonstrates integration into a host application.
