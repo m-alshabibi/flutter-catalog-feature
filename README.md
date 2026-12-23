@@ -18,9 +18,13 @@
  
 </p>
 
+<p align="center">
+  <img src="screenshots/showcase.png" alt="Flutter Catalog Feature Showcase" width="100%" />
+</p>
+
 Flutter Catalog Feature provides catalog groups, item details, and user-specific favorites. It is designed as a reusable feature module, not a standalone application. The example/ directory demonstrates integration into a host application.
 
-## What the feature provides
+## Features
 
 - Displays catalog groups and the catalog items that belong to each group.
 - Displays an item's details, including its long description and image gallery.
