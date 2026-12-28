@@ -15,8 +15,14 @@
   <img src="https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Architecture-Clean%20Architecture-6C63FF" />
   <img src="https://img.shields.io/badge/Offline--First-Supported-2E8B57" />
+  <a href="LICENSE">
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
+</a>
+  
  
 </p>
+
+
 
 <p align="center">
   <img src="screenshots/showcase.png" alt="Flutter Catalog Feature Showcase" width="100%" />
@@ -129,6 +135,11 @@ See the [Integration guide](docs/integration-guide.md) for setup and lifecycle g
 - [Architecture decisions](docs/architecture-decisions.md)
 - [Roadmap and known limitations](docs/roadmap.md)
 
-## Distribution status
+## License
 
-The package is not configured for pub.dev publication (`publish_to: none`). No license is present, so reuse and redistribution terms remain for the project owner to decide.
+This project is licensed under the [MIT License](LICENSE).
+
+## Package Status
+
+The package is currently not published on pub.dev (`publish_to: none`).
+
