@@ -5,7 +5,7 @@
     width="760"
   />
 </p>
-
+ 
 <p align="center">
   <strong>A reusable, offline-capable catalog feature for Flutter host applications.</strong>
 </p>
